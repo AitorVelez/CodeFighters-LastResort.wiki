@@ -1,1 +1,1 @@
-Design
+In this location we will upload the highlights regarding the game's design.
