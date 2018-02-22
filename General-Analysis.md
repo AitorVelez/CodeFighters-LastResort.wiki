@@ -1,1 +1,3 @@
-Welcome to the CodeFighters-LastResort wiki!
+Last Resort is a side scrolling shooter launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation. 
+
+
