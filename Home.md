@@ -2,3 +2,47 @@ Welcome to the CodeFighters-LastResort wiki!
 
 
 ![Last Resort ](https://static.giantbomb.com/uploads/original/2/26740/1041047-lr_front.jpg)
+
+
+## Game description:
+
+Last Resort is a arcade side scrolling shooter (Shoot 'em up) launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture.
+
+The plot is about a distopic future where mankind has dveloped the necessary technology for space colonozation, the main computer of the first space station has been infected with a mysterious virus activating his self defenses and convincing some humans to atack the earth. All earth hope is put into spaceships that can fight these threat.
+
+The player control a cyber jet with which have to complet 5 levels destroying the end stage bosses. 
+
+![](https://www.arcade-museum.com/images/118/1181242126124.png)
+
+## Responsibilities
+
+### Management
+
+Aitor Velez: Personal Github
+
+### Art/Design
+
+Marc Doctor: Personal Github
+
+### Code
+
+Guillem Sanchez: Personal Github
+
+Sebastian Lopez: Personal Github
+
+### Q&A
+
+Roger Cano: Personal Github
+
+## Links:
+
+[Art](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)
+
+[Audio](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
+
+[UI](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
+
+[Design](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
+
+[General Analysis](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
+ 
