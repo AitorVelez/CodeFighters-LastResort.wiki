@@ -1,6 +1,6 @@
 Welcome to the CodeFighters-LastResort wiki!
 
-#LAST RESORT:Code Fighters:
+# LAST RESORT:Code Fighters:
 
 ![Last Resort ](https://static.giantbomb.com/uploads/original/2/26740/1041047-lr_front.jpg)
 
