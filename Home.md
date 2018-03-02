@@ -16,23 +16,23 @@ The player control a cyber jet with which have to complet 5 levels destroying th
 
 ## Responsibilities
 
-### Management
+#### Management 
+Aitor Velez: Personal Github [here](https://github.com/AitorVelez)
 
-Aitor Velez: Personal Github
 
-### Art/Design
+#### Art/Design 
+Marc Doctor: Personal Github [here](https://github.com/thedoctormarc)
 
-Marc Doctor: Personal Github
 
-### Code
+#### Code
+Guillem Sanchez: Personal Github [here](https://github.com/GuillemSanchez)
 
-Guillem Sanchez: Personal Github
+Sebastian Lopez: Personal Github [here](https://github.com/Sebi-Lopez)
 
-Sebastian Lopez: Personal Github
 
-### Q&A
+#### Q&A
+Roger Cano: Personal Github [here](https://github.com/RogerCano)
 
-Roger Cano: Personal Github
 
 ## Links:
 
