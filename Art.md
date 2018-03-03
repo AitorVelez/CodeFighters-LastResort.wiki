@@ -36,6 +36,7 @@ Then, our spaceship goes through a tunnel. At this moment, the player is introdu
 CRATER
 
 Finally, we come up against a massive crater, the scenario for the boss battle. 
+
 tileset:
 
 
@@ -54,7 +55,9 @@ _Level 3 _
 SEA & MACHINERY
 
 After defeating the previous level's boss, the player now enters a sea stage in where confronts a battleship. From the artistic point of view, it is indeed remarkable. 
+
 CITY OVERVIEW 
+
 Having briefly gone through space, the boss fight occurs in front of a city landscape covered by profound redish colors.
 
 tileset: 
@@ -64,13 +67,16 @@ _Level 4 _
 
 MACHINERY
 
+The level focuses on showing massive amounts of cables, connections and devices, all merged in a background which gets more compound at the end of the stage. 
+
+
 tileset: 
 
 
 _Level 5 _
 
 SPACE
-
+At the final stage, our spaceship makes its way through the outer space at vertiginous speed. A giant enemy, call it a spaceship, emerges and we must destroy part of it with the purpouse of entering. Consequently, the interior is shown as we proceed to fight against the final boss: sort of a robotic alien creature with the mouth wide open.  
 tileset: 
  
 
