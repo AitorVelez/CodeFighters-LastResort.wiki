@@ -9,9 +9,9 @@ Welcome to the CodeFighters-LastResort wiki!
 
 Last Resort is a arcade side scrolling shooter (Shoot 'em up) launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture.
 
-The plot is about a distopic future where mankind has dveloped the necessary technology for space colonozation, the main computer of the first space station has been infected with a mysterious virus activating his self defenses and convincing some humans to atack the earth. All earth hope is put into spaceships that can fight these threat.
+The plot is about a distopic future where mankind has developed the necessary technology for space colonization; the main computer of the first space station has been infected with a mysterious virus activating his self defenses and convincing some humans to atack the earth. All hope for the earth is put into spaceships that can fight these threat.
 
-The player control a cyber jet with which have to complet 5 levels destroying the end stage bosses. 
+The player controls a cyber jet with which has to complete 5 levels destroying the end stage bosses. 
 
 ![](https://www.arcade-museum.com/images/118/1181242126124.png)
 
