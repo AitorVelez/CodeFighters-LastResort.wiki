@@ -6,6 +6,10 @@ The plot is set in a future time where humans have to battle against machinery. 
 # Concept Art? 
 
 # Art References
+Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
+![Akira](https://hg101.kontek.net/lastresort/comp1.png)
+![Last Resort](https://hg101.kontek.net/lastresort/lresort002.png)
+
 # Level Art
 
 _Level 1_
