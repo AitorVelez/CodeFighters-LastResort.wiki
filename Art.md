@@ -24,12 +24,20 @@ Last Resort
 # Level Art
 
 _Level 1_
+CITY
+TUNNEL
+CRATER
+
 tileset:
 _Level 2 _
+DESTROYED CITY
 tileset: 
 _Level 3 _
+SEA & MACHINERY
+CITY OVERVIEW 
 tileset:  
 _Level 4 _
+
 tileset: 
 _Level 5 _
 tileset: 
