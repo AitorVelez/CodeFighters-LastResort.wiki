@@ -2,6 +2,8 @@ Welcome to the CodeFighters-LastResort wiki!
 
 # LAST RESORT:Code Fighters
 
+![Logo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Team%20logo/CodeFighters.jpg?raw=true)
+
 _Code Fighters logo_
 
 ![Last Resort ](https://static.giantbomb.com/uploads/original/2/26740/1041047-lr_front.jpg)
