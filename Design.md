@@ -2,7 +2,7 @@
 
 ## Narrative Structure
 
-## Gameplay
+## Gameplay and Controls
 
 The controlers of the game are 1 joystick and 2 buttons per player. The movement of the spaceship can be controlled with the joystick along with the movement of the indestructible robot drone. The weapon of the spaceship can be shot with the button A. This weapon is unidirectional, meaning that it only can shoot to the right of the screen and horizontally. The weapon, as mentioned above, can be upgraded with three levels of three different types of firepower. Additionally, you can obtain extra speed collecting a power-up.
 
