@@ -6,7 +6,11 @@ When you enter the game you see the logos of SNK and NeoGeo. Then an animation c
 
 ![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/initialVid.png?raw=true)
 
-After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
+After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. 
+
+![Options](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20Options/GameOptions.png?raw=true)
+
+In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
 If you dont push any button or dont enter coins the game will show you a demo of the game.
 When we have pressed continue, in the options screen a tutorial can be seen. It shows how to control the spaceship and the unit. And how to shot.
 
