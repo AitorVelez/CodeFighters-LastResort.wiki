@@ -42,6 +42,11 @@ Stage clear screen: When finishing each level a screen comes out, it shows how m
 
 ![StageClr](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Stages/Stage3.png?raw=true)
 
+
+Highscore screen: When we have finished the game it appears a list with all the highscores that have been achieved.
+
+![higs](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Highscores/Highscore.png?raw=true)
+
 Final game screen: When the player finishes all the game we can see a text that explains that the galaxy has been saved.
 When we have finished the game, the game restarts, but the score is mantained.
 
