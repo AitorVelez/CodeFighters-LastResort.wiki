@@ -42,7 +42,7 @@ if the user run out of lives they can restart the game using 1 coin.
 
 Game over screen. This screen appears when the user loses all the lives.
 
-![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20over/GameOver.png?raw=true)![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20end/GameEnd.png?raw=true)
+![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20over/GameOver.png?raw=true) ![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20end/GameEnd.png?raw=true)
 
 The screen of the stage clear.
 
