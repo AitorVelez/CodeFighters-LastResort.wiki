@@ -6,9 +6,9 @@ Welcome to the CodeFighters-LastResort wiki!
 
 _Code Fighters logo_
 
-![Last Resort ](https://static.giantbomb.com/uploads/original/2/26740/1041047-lr_front.jpg)
+![Last Resort ](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/LastResort2.png?raw=true)
 
-
+_Last Resort title_
 ## Game description:
 
 Last Resort is a arcade side scrolling shooter (Shoot 'em up) launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture.
