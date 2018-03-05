@@ -40,6 +40,8 @@ Game over screen: This screen appears when the user loses all the lives.
 
 Stage clear screen: When finishing each level a screen comes out, it shows how many points we did in the whole level.
 
+![StageClr](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Stages/Stage3.png?raw=true)
+
 Final game screen: When the player finishes all the game we can see a text that explains that the galaxy has been saved.
 When we have finished the game, the game restarts, but the score is mantained.
 
