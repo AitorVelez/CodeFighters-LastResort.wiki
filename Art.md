@@ -82,4 +82,6 @@ tileset:
 
 # Sprites? 
 
+[Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
+
 
