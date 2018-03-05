@@ -40,18 +40,16 @@ if the user run out of lives they can restart the game using 1 coin.
 
 # Finishing game
 
-Game over screen. This screen appears when the user loses all the lives.
+Continue screen: If the player loses its lives a countdown starts. If the player does nothing Game Over screen will appear.
+
+Game over screen: This screen appears when the user loses all the lives.
+
+Stage clear screen: When finishing each level a screen comes out, it shows how many points we did in the whole level.
+
+Final game screen: When the player finishes all the game we can see a text that explains that the galaxy has been saved.
+When we have finished the game, the game restarts, but the score is mantained.
 
 ![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20over/GameOver.png?raw=true) ![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20end/GameEnd.png?raw=true)
 
-The screen of the stage clear.
-
-
-
-If the user finish the game will find the final screen. 
-
-
-
-Then the game restarts but the punctuation stays.
 
 [Anterior page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
