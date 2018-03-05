@@ -9,8 +9,11 @@ The plot is set in a future time where humans have to battle against machinery. 
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
 
 ![Akira](https://hg101.kontek.net/lastresort/comp1.png)
+
 _Screenshot of the film: Akira_
+
 ![Last Resort](https://hg101.kontek.net/lastresort/lresort002.png)
+
 _Background of level 1 Last Resort_
 
 Akira 
