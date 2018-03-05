@@ -12,7 +12,7 @@ As explained before, the drone must be obtained before being able to use it. The
 This "shot" is engaged by holding the A button. The more it charges the higher the damage it deals.  
 
 
-The rotation of the drone can be locked and freed by pressing the button B. Once its stopped, the drone will mantain its relative position with the spaceship. This can be used as an efficient shield, as the drone is undestructible, and it will protect the spaceship from certain and small enemies and small projectiles. Althought the movement rotation is locked, the rotation of the drone itself its still active, so it still can shot its bullets in multiple direction.
+The rotation of the drone can be locked and released by pressing the button B. Once its locked, the drone will mantain its relative position with the spaceship. This can be used as an efficient shield, as the drone is undestructible, and it will protect the spaceship from certain and small enemies and small projectiles. Althought the movement rotation is locked, the rotation of the drone itself its still active, so it still can shot its bullets in multiple direction.
 
 
 
