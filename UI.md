@@ -1,4 +1,4 @@
-You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/UI)in our repository.
+You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/UI) in our repository.
 
 # Game Start and tutorial
 
