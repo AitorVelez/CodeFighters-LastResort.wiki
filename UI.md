@@ -13,10 +13,9 @@ PSD:Solo me falta colgar las imagenes.
 
 You can find the UI sprites in our repository.
 
-## Game Start and tutorial
+# Game Start and tutorial
 
 When you enter the game you see the logos of SNK and NeoGeo.
-
 
 
 
@@ -40,6 +39,7 @@ The tutorial (Both consoles).
 
 After the tutorial a little intro shows up.
 
+## In game
 
 
 In game you will find this properties.
@@ -51,6 +51,7 @@ A second player can enter pushing start where the user is in game, on the arcade
 
 if the user run out of lives they can restart the game using 1 coin.
 
+## Finishing game
 
 Game over screen. This screen appears when the user loses all the lives.
 
