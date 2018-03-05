@@ -64,3 +64,4 @@ If the user finish the game will find the final screen.
 
 Then the game restarts but the punctuation stays.
 
+[Anterior page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
