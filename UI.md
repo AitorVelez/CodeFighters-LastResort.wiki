@@ -4,7 +4,7 @@ You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastRes
 
 When you enter the game you see the logos of SNK and NeoGeo. Then an animation comes up and shows the name of Last Resort.
 
-
+![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/initialVid.png?raw=true)
 
 After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
 If you dont push any button or dont enter coins the game will show you a demo of the game.
@@ -21,6 +21,7 @@ While we are playing we can see the HUD. In both top corners we can see player's
 
 
 ![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/UI%201p%20and%202p/UI%202p.png?raw=true)
+
 _HUD_
 
 
@@ -29,7 +30,7 @@ if the user run out of lives they can restart the game using 1 coin.
 
 # Finishing game
 
-Continue screen: If the player loses its lives a countdown starts. If the player does nothing Game Over screen will appear.
+Continue screen: If the player loses its lives a countdown starts. If the player doesn't insert a coin the Game Over screen will appear. 
 
 Game over screen: This screen appears when the user loses all the lives.
 
