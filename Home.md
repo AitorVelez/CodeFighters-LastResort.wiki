@@ -6,7 +6,7 @@ Welcome to the CodeFighters-LastResort wiki!
 
 _Code Fighters logo_
 
-![Last Resort ](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/LastResort2.png?raw=true)
+![Last Resort ](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/LastResort2.png?raw=true)
 
 _Last Resort title_
 ## Game description:
