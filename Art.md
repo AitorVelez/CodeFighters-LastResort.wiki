@@ -35,28 +35,28 @@ _Screenshot of the film: Akira_
 _Background of level 2 Last Resort_
 
 
-# Level Art
+## Level Art
 
-# Level 1
+## Level 1
 
-## CITY
+### CITY
 
 When the gameplay starts, the player is already in the middle of a war. The background is set to a city characterized by tall buildings, presumably at night judging by the lightning coming form its windows and the range of colors, such as violet or attenuated red. 
 
-## TUNNEL
+### TUNNEL
 
 Then, our spaceship goes through a tunnel. At this moment, the player is introduced to the mechanical theme. 
 
-## CRATER
+### CRATER
 
 Finally, we come up against a massive crater, the scenario for the boss battle. 
 
 tileset:
 
 
-# Level 2
+## Level 2
 
-## DESTROYED CITY
+### DESTROYED CITY
 
 A City is now displayed completely flooded. We move along the ruins and come up against a partially destroyed brick wall.
 The snake-type enemy which appears at the start of this level is artistically worth mentioning and creative. 
@@ -64,22 +64,22 @@ The snake-type enemy which appears at the start of this level is artistically wo
 tileset: 
 
 
-# Level 3
+## Level 3
 
-## SEA & MACHINERY
+### SEA & MACHINERY
 
 After defeating the previous level's boss, the player now enters a sea stage in where confronts a battleship. From the artistic point of view, it is indeed remarkable. 
 
-## CITY OVERVIEW 
+### CITY OVERVIEW 
 
 Having briefly gone through space, the boss fight occurs in front of a city landscape covered by profound redish colors.
 
 tileset: 
 
 
-_Level 4 _
+## Level 4
 
-MACHINERY
+### MACHINERY
 
 The level focuses on showing massive amounts of cables, connections and devices, all merged in a background which gets more compound at the end of the stage. 
 
@@ -87,9 +87,9 @@ The level focuses on showing massive amounts of cables, connections and devices,
 tileset: 
 
 
-_Level 5 _
+## Level 5
 
-SPACE
+### SPACE
 At the final stage, our spaceship makes its way through the outer space at vertiginous speed. A giant enemy, call it a spaceship, emerges and we must destroy part of it with the purpouse of entering. Consequently, the interior is shown as we proceed to fight against the final boss: sort of a robotic alien creature with the mouth wide open.  
 tileset: 
  
