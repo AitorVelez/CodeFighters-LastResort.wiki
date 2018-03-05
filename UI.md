@@ -2,27 +2,13 @@ You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastRes
 
 # Game Start and tutorial
 
-When you enter the game you see the logos of SNK and NeoGeo.
+When you enter the game you see the logos of SNK and NeoGeo. Then an animation comes up and shows the name of Last Resort.
 
 
 
-After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console.
-
-
-if you dont push any button or dont enter coins the game will show you a demo of the game.
-
-
-
-At the end of this the game shows the highest punctuations of the people. The user will see at the top the best punctuation.
-
-
-
-In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
-
-
-The tutorial (Both consoles).
-
-
+After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
+If you dont push any button or dont enter coins the game will show you a demo of the game.
+When we have pressed continue, in the options screen a tutorial can be seen. It shows how to control the spaceship and the unit. And how to shot.
 
 After the tutorial a little intro shows up.
 
@@ -30,12 +16,15 @@ After the tutorial a little intro shows up.
 
 
 In game you will find this properties.
+While we are playing we can see the HUD. In both top corners we can see player's lives. If there's only one player ingame this data won't be there. In the middle of the top screen we can see the highscore, and who has made it. Between player lives and highscore we can see the number of points that we have. In both down corners we can see a the pow bar,which makes the player shot the unit when it is filled.
+
+
+
+![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/UI%201p%20and%202p/UI%202p.png?raw=true)
+_HUD_
 
 
 A second player can enter pushing start where the user is in game, on the arcade, it will cost 1 coin.
-
-
-
 if the user run out of lives they can restart the game using 1 coin.
 
 # Finishing game
