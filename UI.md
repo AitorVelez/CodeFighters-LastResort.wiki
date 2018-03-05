@@ -1,17 +1,4 @@
-
-### ### ¡¡¡Estoy haciendo esta pagina!!!
-Guillem 
-PSD:Solo me falta colgar las imagenes.
-
-
-
-
-
-
-
-
-
-You can find the UI sprites in our repository.
+You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/UI)in our repository.
 
 # Game Start and tutorial
 
