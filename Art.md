@@ -82,6 +82,7 @@ tileset:
 
 # Sprites? 
 
-[Anterior page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki)       [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
+[Anterior page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki)       
+[Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
 
 
