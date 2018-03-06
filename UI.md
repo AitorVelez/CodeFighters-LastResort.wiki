@@ -4,11 +4,11 @@ You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastRes
 
 When you enter the game you see the logos of SNK and NeoGeo. Then an animation comes up and shows the name of Last Resort.
 
-![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Starting%20titles/initialVid.png?raw=true)
+![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/initialVid.png?raw=true)
 
 After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. 
 
-![Options](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20Options/GameOptions.png?raw=true) ![tut](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Tutorial/lresort007.png?raw=true)
+![Options](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20Options/GameOptions.png?raw=true) ![tut](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Tutorial/lresort013.png?raw=true)
 
 In the console gameplay when the user push start a menu will show up, there the user can change the dificulty of the game, the number of "coins" (to restart the level when the user run out of lives) that the user want, and can listen to the game soundtrack.
 If you dont push any button or dont enter coins the game will show you a demo of the game.
@@ -24,7 +24,7 @@ While we are playing we can see the HUD. In both top corners we can see player's
 
 
 
-![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/UI%201p%20and%202p/UI%202p.png?raw=true)
+![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/UI%201p%20and%202p/UI%202p.png?raw=true)
 
 _HUD_
 
@@ -40,17 +40,17 @@ Game over screen: This screen appears when the user loses all the lives.
 
 Stage clear screen: When finishing each level a screen comes out, it shows how many points we did in the whole level.
 
-![StageClr](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Stages/Stage3.png?raw=true)
+![StageClr](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Stages/Stage3.png?raw=true)
 
 
 Highscore screen: When we have finished the game it appears a list with all the highscores that have been achieved.
 
-![higs](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Highscores/Highscore.png?raw=true)
+![higs](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Highscores/Highscore.png?raw=true)
 
 Final game screen: When the player finishes all the game we can see a text that explains that the galaxy has been saved.
 When we have finished the game, the game restarts, but the score is mantained.
 
-![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20over/GameOver.png?raw=true) ![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/UI/Game%20end/GameEnd.png?raw=true)
+![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20over/GameOver.png?raw=true) ![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20end/GameEnd.png?raw=true)
 
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
