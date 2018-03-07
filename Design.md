@@ -24,7 +24,7 @@
 | ------------- |:-------------:|:----------------------------------------------------------- |
 |               |H power        |The H pick-up gives you cluster missiles.                    |               
 |               |L power        |The L pick-up gives you lasers.                              | 
-|               |G power        |The G power is two missiles that fly above and below you.    | 
+|![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Azul.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Roja.png?raw=true)              |G power        |The G power is two missiles that fly above and below you.    | 
 |               |S power        |This will boost your speed and maneuverability.              | 
 |               |Z power        |This will slow you down, so avoid it.                        |        
 
