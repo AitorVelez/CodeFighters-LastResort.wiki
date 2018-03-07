@@ -3,8 +3,6 @@
 
 ### Enemies and bosses
 
-
-
 | Character(picture)| Name| Behaviour|levels at which it appears|
 | ------------- |:-------------:|:-------------:|:------------- |
 |               |Lamella        |               |               |  
@@ -30,6 +28,10 @@
 |               |S power        |This will boost your speed and maneuverability.              | 
 |               |Z power        |This will slow you down, so avoid it.                        |        
 
+#### NOTE: Blue vs. Red power
+***
+H, L and G power can be red or blue. The blue orb rebounds off walls, while the red orb rolls along walls and hit
+anything in the way.
 
 ## Narrative Structure
 
