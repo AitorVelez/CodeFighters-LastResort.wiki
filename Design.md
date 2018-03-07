@@ -1,8 +1,13 @@
 ## Analysis of each level
 
+
 ### Enemies and bosses
 
+
+
 ### Items and powerups
+
+
 
 ## Narrative Structure
 
