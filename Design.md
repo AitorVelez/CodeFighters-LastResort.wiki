@@ -60,7 +60,7 @@ The rotation of the drone can be locked and released by pressing the button B. O
 
 
 
-    Hola me llamo ralph wigum
+     Hola me llamo ralph wigum
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
