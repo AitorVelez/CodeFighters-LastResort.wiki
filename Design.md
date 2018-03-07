@@ -2,7 +2,7 @@
 
 
 ### Enemies and bosses
-
+|---|---|---|---|
 |Character(picture)|Name|Behaviour|levels at which it appears|   
 |   |   |   |   |
 |   |   |   |   |   
