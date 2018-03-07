@@ -7,10 +7,27 @@
 
 | Character(picture)| Name| Behaviour|levels at which it appears|
 | ------------- |:-------------:|:-------------:| -------------:|
-|               |               |               |               |  
-|               |               |               |               | 
-|               |               |               |               | 
-|               |               |               |               | 
+|               |Lamella        |               |               |  
+
+|               |Iron claw      |               |               | 
+
+|               |Gustav         |               |               | 
+
+|               |Red Bug        |               |               | 
+
+|               |Metal bee      |               |               | 
+
+|               |Bruken         |               |               | 
+
+|               |lvl2 boss      |               |               | 
+
+|               |lvl3 boss      |               |               | 
+
+|               |lvl4 boss      |               |               | 
+
+|               |King           |               |               | 
+
+
 
 ### Items and powerups
 
