@@ -21,7 +21,13 @@
 
 
 ### Items and powerups
-
+| Pow(picture)| Name| Description|
+| ------------- |:-------------:| -------------:|
+|               |H power        |The H pick-up gives you cluster missiles.            |               
+|               |L power        |The L pick-up gives you lasers.               | 
+|               |G power        |The G power is two missiles that fly above and below you.               | 
+|               |S power        |This will boost your speed and maneuverability.               | 
+|               |Z power        | This will slow you down, so avoid it.              |        
 
 
 ## Narrative Structure
