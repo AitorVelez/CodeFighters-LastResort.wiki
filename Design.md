@@ -6,7 +6,7 @@
 
 
 | Character(picture)| Name| Behaviour|levels at which it appears|
-| ------------- |:-------------:|:-------------:| -------------:|
+| ------------- |:-------------:|:-------------:|:-------------:|
 |               |Lamella        |               |               |  
 |               |Iron claw      |               |               | 
 |               |Gustav         |               |               | 
@@ -23,7 +23,7 @@
 ### Items and powerups
 
 | Pow(picture)  | Name          |Description                                                  |
-| ------------- |:-------------:|-----------------------------------------------------------:|
+| ------------- |:-------------:|:-----------------------------------------------------------:|
 |               |H power        |The H pick-up gives you cluster missiles.                    |               
 |               |L power        |The L pick-up gives you lasers.                              | 
 |               |G power        |The G power is two missiles that fly above and below you.    | 
