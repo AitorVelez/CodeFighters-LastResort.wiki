@@ -22,7 +22,7 @@
 
 ### Items and powerups
 
-| Pow(picture)| Name| Description|
+| Pow(picture)  | Name          |Description|
 | ------------- |:-------------:| -----------------------------------------------------------:|
 |               |H power        |The H pick-up gives you cluster missiles.                    |               
 |               |L power        |The L pick-up gives you lasers.                              | 
