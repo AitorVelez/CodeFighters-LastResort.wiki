@@ -38,11 +38,6 @@ Sebastian Lopez: Personal Github [here](https://github.com/Sebi-Lopez)
 #### Q&A
 Roger Cano: Personal Github [here](https://github.com/RogerCano)
 
-<blockquote><p>Tot aquest paràgraf està posat dins d'un element <code>blockquote</code> d'HTML.
- Aquests blocs poden canviar de mida i el text s'adapta.  És possible afegir
- tants salts de línia com vulguis i s'analitzarà com si fos
- un únic bloc.</p></blockquote>
-
 
 ## Links:
 
