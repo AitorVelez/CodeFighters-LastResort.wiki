@@ -51,9 +51,8 @@ Roger Cano: Personal Github [here](https://github.com/RogerCano)
 
 [General Analysis](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
  
-
+| Hola  | me  |llamo |   ralph|   |
 |   |   |   |   |   |
 |---|---|---|---|---|
-| Hola  | me  |llamo |   ralph|   |
 |   |   |   |   |   |
 |   |   |   |   |   |
