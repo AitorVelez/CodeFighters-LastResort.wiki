@@ -1,5 +1,9 @@
 ## Analysis of each level
 
+### Enemies and bosses
+
+### Items and powerups
+
 ## Narrative Structure
 
 The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution humans had turned the land into a vast desert. Humans have started the space emigration.
