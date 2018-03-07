@@ -6,7 +6,7 @@
 
 
 | Character(picture)| Name| Behaviour|levels at which it appears|
-| ------------- |:-------------:|:-------------:|:-------------:|
+| ------------- |:-------------:|:-------------:|:------------- |
 |               |Lamella        |               |               |  
 |               |Iron claw      |               |               | 
 |               |Gustav         |               |               | 
