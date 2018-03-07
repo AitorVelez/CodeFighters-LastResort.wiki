@@ -21,7 +21,7 @@
 ### Items and powerups
 
 | Pow(picture)  | Name          |Description                                                  |
-| ------------- |:-------------:|:----------------------------------------------------------- |
+|:-------------:|:-------------:|:----------------------------------------------------------- |
 |![BlueH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20H/Caja%20Azul.png?raw=true) ![RedH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20H/Caja%20Roja.png?raw=true)               |H power        |The H pick-up gives you cluster missiles.                    |               
 |![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Azul.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Roja.png?raw=true)               |L power        |The L pick-up gives you lasers.                              | 
 |![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Azul.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Roja.png?raw=true)              |G power        |The G power is two missiles that fly above and below you.    | 
