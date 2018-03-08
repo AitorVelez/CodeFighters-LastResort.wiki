@@ -2,11 +2,11 @@ All the sound effects and melodies in the game were carefully produced in order 
 
 Also you can listen to all the songs in the game just by changing the difficulty in the start of the game, as each difficulty will show each stage music. In this location we will feature the the game's soundtracks.
 
-Audio in wma
+We extracted the audio 
+
+Audio in .wav
 
 Music:
-
-
 
 Effects:
 
