@@ -11,7 +11,9 @@
 | |**Tank**| |Stage 1 |?|? |
 |               |**Iron claw**    |               |               | 
 |               |**Metal bee**    |               |               |6|300   |
+|   |**Red Lamella**|   |?|   |
 |               |**Bruken**       |               |               | 
+
 |   |**Red Bug**|   |   |   |
 |   |**Gustvav**|   |   |   |
 |   |**Boss 1**|   |1|   |
