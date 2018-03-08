@@ -2,10 +2,10 @@
 
 
 ### Enemies Stage 1
-| Character| Name| Behaviour|levels at which it appears|Hits|Points|
+| Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------:|:------------- |----|------|
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | Usually appear in group, and move in a straight line |           | 1  | 100  |
-|               |**Car**         |               |Level 1        | 1  |100   |
+|               |**Car**         |Unoffensive. Move straight to the right of the screen, different speeds. |Level 1        | 1  |100   |
 |               |**Lamella**      |               |               |  1 |100   |
 |               |**Iron claw**    |               |               | 
 |               |**Metal bee**    |               |               |  ? |300   |
