@@ -18,7 +18,7 @@ Apparently, some of the backgrounds are an obvious reference to the anime "Akira
 
 _Screenshot of the film: Akira_
 
-![Last Resort](https://hg101.kontek.net/lastresort/lresort002.png)
+![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Buildings.png)
 
 _Background of level 1 Last Resort_
 
@@ -27,16 +27,15 @@ _Background of level 1 Last Resort_
 
 _Akira crater_
 
-![](https://hg101.kontek.net/lastresort/crater2.png)
+![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/crater.png)
 
 _Last Resort crater_
 
-
-![](https://hg101.kontek.net/lastresort/comp3.png)
+![](https://hg101.kontek.net/lastresort/comp1.png)
 
 _Screenshot of the film: Akira_
 
-![](https://hg101.kontek.net/lastresort/lresort006.png)
+![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/destroyedbuildings.png)
 
 _Background of level 2 Last Resort_
 
