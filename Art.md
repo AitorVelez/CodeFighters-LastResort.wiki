@@ -9,7 +9,11 @@ As we weren't able to find the concept art, we will now feature some related art
 
 ![Original Cover](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Cover.png)
 
+Original cover
+
 ![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/cameo.png)
+
+A "cameo"
 
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
