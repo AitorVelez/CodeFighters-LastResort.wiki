@@ -7,10 +7,10 @@
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | They move in a straight horizontal line from right to left.|Stage 1...|1| 100  |
 |![Iron Craw](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/iron_craw.png)|**Iron claw**|It spawns little drones that follow the Space Ship. Ends up going out of screen through the left if not killed.|Stage 1 ..?|35(?)|1000| 
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
-||**Lamella**| They spawn and, after a brief delay, they fly to the last position of the space ship. If they don't hit the spaceship they disappear.|Stages 1, 2, 3, 4, 5(?)|1|100   |
+||**Lamella**| They spawn and, after a brief delay, they fly to the last position of the space ship. If they don't hit the spaceship they disappear.|Stages 1, 2, 3, 4, 5(?)|1|100|
 ||**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 ||**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
-||**Red Lamella**|It's the same as Lamella, but way harder to kill. It spawns with the final bosses of each stage.|?||
+||**Red Lamella**|It's the same as Lamella, but way harder to kill. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?||
 |               |**Bruken**       |               |               | 
 |   |**Red Bug**|   |   |   |
 |   |**Gustvav**|   |   |   |
