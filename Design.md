@@ -4,12 +4,13 @@
 ### Enemies and bosses
 
 | Character(picture)| Name| Behaviour|levels at which it appears|Hits|Points|
-| ------------- |:-------------:|:-------------:|:------------- |---|---|
-|               |Lamella        |               |               |  
+| ------------- |:-------------:|:-------------:|:------------- |----|------|
+|               |Car            |               |Level 1        | 1  |100   |
+|               |Lamella        |               |               |  1 |100   |
 |               |Iron claw      |               |               | 
 |               |Gustav         |               |               | 
 |               |Red Bug        |               |               | 
-|               |Metal bee      |               |               | 
+|               |Metal bee      |               |               |  ? |300   |
 |               |Bruken         |               |               | 
 |               |lvl2 boss      |               |               | 
 |               |lvl3 boss      |               |               | 
