@@ -5,7 +5,11 @@ The plot is set in a future time where humans have to battle against machinery. 
 
 # Concept Art 
 
-As we weren't able to find the concept art, we will now feature some related art pieces: 
+We weren't able to find the concept art of this game. However, these are some black and white original designs extracted from a manual; all of them show enemies:  
+
+
+
+We will now feature some related  pieces: 
 
 ![Original Cover](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Cover.png)
 
