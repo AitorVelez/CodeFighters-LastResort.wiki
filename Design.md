@@ -9,7 +9,6 @@
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
 |               |**Lamella**      |               |Stages 1, 2, 3, 4, 5|  1 |100   |
 | |**Tank**| |Stage 1 |?|? |
-
 |               |**Metal bee**    |               |               |6|300   |
 |   |**Red Lamella**|   |?|   |
 |               |**Bruken**       |               |               | 
