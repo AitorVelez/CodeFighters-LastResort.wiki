@@ -11,38 +11,15 @@
 |               |**Iron claw**    |               |               | 
 |               |**Metal bee**    |               |               |  ? |300   |
 |               |**Bruken**       |               |               | 
-
-### Enemies Stage 2 
-|Character|Name|Behaviour|Hits|Points|
-|:---:|:---:|:---:|:---:|:---:|
 |   |**Red Bug**|   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |**Boss**|   |   |   |
-|   |   |   |   |   |
-
-### Enemies Stage 3
-|Character|Name|Behaviour|Hits|Points|
-|:---:|:---:|:---:|:---:|:---:|
-|   |   |   |   |   |
-|   |**Gustav**|   |   |   |
-|   |   |   |   |   |
-|   |*Boss*|   |   |   |
-### Enemies Stage 4
-|Character|Name|Behaviour|Hits|Points|
-|:---:|:---:|:---:|:---:|:---:|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |**Boss**|   |   |   |
-
-### Enemies Stage 5
-|Character|Name|Behaviour|Hits|Points|
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|   |**Gustvav**|   |   |   |
+|   |**Boss 1**|   |   |   |
+|   |**Boss 2**|   |   |   |
+|   |**Boss 3**|   |   |   |
+|   |**Boss 4**|   |   |   |
 |   |**KING**|   |   |   |
+
+
 
 ### Items and powerups
 
