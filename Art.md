@@ -23,6 +23,7 @@ _Screenshot of the film: Akira_
 _Background of level 1 Last Resort_
 
 
+
 ![](https://hg101.kontek.net/lastresort/crater1.png)
 
 _Akira crater_
@@ -31,6 +32,8 @@ _Akira crater_
 
 _Last Resort crater_
 
+
+
 ![](https://hg101.kontek.net/lastresort/comp1.png)
 
 _Screenshot of the film: Akira_
@@ -38,6 +41,7 @@ _Screenshot of the film: Akira_
 ![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/destroyedbuildings.png)
 
 _Background of level 2 Last Resort_
+
 
 
 ## Level Art
