@@ -2,8 +2,6 @@ All the sound effects and melodies in the game were carefully produced in order 
 
 Also you can listen to all the songs in the game just by changing the difficulty in the start of the game, as each difficulty will show each stage music. In this location we will feature the the game's soundtracks.
 
-Audio in .wav
-
 Music:
 1. [Jack to the metro] - (song that plays at the start of stage 1)
 2. [Vice] - (song that plays when entering the stage 1 bossfight)
@@ -26,7 +24,6 @@ Music:
 Effects:
 
 * [Insert coin sound effect](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
-Ç
 * [Tutorial sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/002.%20Tutorial.wav)
 * [Cinematic sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/003.%20Cinematic.wav)
 * [Shot sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/004.%20Shot%20-%20center.wav)
