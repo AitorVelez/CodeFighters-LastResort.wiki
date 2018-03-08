@@ -1,4 +1,10 @@
+## Narrative Structure
 
+The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution humans had turned the land into a vast desert. Humans have started the space emigration.
+
+Humans have started building cities in the space, but then a dangerous signal is traced. There's a computer virus in the main computer of the third colony. With an alien advanced science,the computer has taken over and it is killing people. Coloniies and cities have been invaded by mobile machines, which are programmed to terminate human liveform. 
+
+All battle-torn space veterans are defeated, and they turn out to be computer's soldiers. There's a last operation to be done: LAST RESORT.
 
 ## Analysis of each level
 
