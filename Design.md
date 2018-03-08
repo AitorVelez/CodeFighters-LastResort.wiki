@@ -10,7 +10,7 @@
 ||**Lamella**| They spawn and, after a brief delay, they fly to the last position of the space ship. If they don't hit the spaceship they disappear.|Stages 1, 2, 3, 4, 5(?)|1|100|
 ||**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 ||**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
-||**Red Lamella**|It's the same as Lamella, but way harder to kill. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?|300|
+||**Red Lamella**|It's the same as Lamella, but way harder to kill and most importantly it does not disappear. It keeps chasing the player untill its killed. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?|300|
 ||**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth.|Stage 1|?|5000| 
 ||**Red Bug**|   |   |   |
 ||**Gustvav**|   |   |   |
