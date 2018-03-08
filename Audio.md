@@ -25,8 +25,31 @@ Music:
 
 Effects:
 
-*[Insert coin sound effect](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
-Ç*
+* [Insert coin sound effect](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
+Ç
+* [Tutorial sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/002.%20Tutorial.wav)
+* [Cinematic sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/003.%20Cinematic.wav)
+* [Shot sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/004.%20Shot%20-%20center.wav)
+* [Player's death](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/005.%20Death.wav)
+* [Explosion 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/006.%20Explosion%201%20-%20center.wav)
+* [Explosion 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/007.%20Explosion%202%20-%20center.WAV)
+* [Charging shot](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/008.%20Charging%20shot.wav)
+* [Release of charged shot](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/009.%20Releasing%20charged%20shot.wav)
+* [Bomb sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/010.%20Bomb%20-%20center.WAV)
+* [Fixing death ball](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/011.%20Fixing%20death%20ball.wav)
+* [Unfixing death ball](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/012.%20Unfixing%20death%20ball.wav)
+* [Laser 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/013.%20Lasser_1-Center.WAV)
+* [Laser 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/014.%20Lasser_2-Center.WAV)
+* [Laser 3](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/015.%20Lasser_3-Center.WAV)
+* [Rocket launcher firing sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/016.%20Rocket%20launcher%20-%20fire%20-%20center.WAV)
+* [Rocket launcher explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
+* [Damage upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/018.%20Damage%20upgrade.wav)
+* [Movement speed upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/019.%20Move%20speed%20upgrade.wav)
+* [Boss explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/020.%20Boss%20explosion%20-%20center.WAV)
+* [Boss turn around](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)
+* [Score sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/022.%20Score.WAV)
+* [Score completed](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/023.%20Score%20completed.wav)
+* [Movement speed downgrade sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/024.%20Move%20speed%20downgrade.wav)
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
