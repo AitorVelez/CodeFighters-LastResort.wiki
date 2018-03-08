@@ -3,7 +3,13 @@
 # Mood Analisis  
 The plot is set in a future time where humans have to battle against machinery. Last Resort's art is presented as quite realistic and complex based on its era standards (see R-Type). Moreover, it contributes to generate the atmosphere in which the gameplay will be displayed. That is to say, the game has got many resources to evoke a wide variety of machines and other engineering apparatuses, that are used as the background for certain levels.  
 
-# Concept Art? 
+# Concept Art 
+
+As we weren't able to find the concept art, we will now feature some related art pieces: 
+
+ ![Original Cover](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Cover.png)
+
+![A "cameo"](https://raw.githubusercontent.com/thedoctormarc/Repos/master/cameo.png)
 
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
