@@ -3,8 +3,8 @@
 
 ### Enemies and bosses
 
-| Character(picture)| Name| Behaviour|levels at which it appears|
-| ------------- |:-------------:|:-------------:|:------------- |
+| Character(picture)| Name| Behaviour|levels at which it appears|Hits|Points|
+| ------------- |:-------------:|:-------------:|:------------- |---|---|
 |               |Lamella        |               |               |  
 |               |Iron claw      |               |               | 
 |               |Gustav         |               |               | 
