@@ -5,7 +5,7 @@
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------:|:------------- |----|------|
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | Usually appear in group, and move in a straight line |           | 1  | 100  |
-|![Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/blue_car_01.png)|**Car**         |Unoffensive. Move straight to the right of the screen, different speeds. |1        | 1  |100   |
+|![Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/blue_car_01.png)|**Car**         |Unoffensive. Moves straight to the right of the screen, different speeds. |1        | 1  |100   |
 | |**Dancers(?)**|They go up and down in the screen while moving to the left.| 1, 2, 3, 4, 5| ? | 300|
 |               |**Lamella**      |               |               |  1 |100   |
 |               |**Iron claw**    |               |               | 
