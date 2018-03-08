@@ -19,8 +19,15 @@ Shoot 'em ups were popular throughout the 1980s and early 1990s. In the mid-1990
 
 # MARKET POSITIONING 
 
+The game competed against titles such as Gradius or R-Type, games that are the same genre and some ideas of this games where implemented in last resort like the R-type power ball. 
+
+Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a monthly American video game magazine. It offers video game news, coverage of industry events, editorial content, and product reviews.), in the rewiew they comment that the game has impressive graphics and sounds but also have moments of lag and extremely short length, they gave it only 5.25 out of 10.
+
 
 # HISTORY 
+
+Last resort is a videogame developed and released by SNK a Japanese video game hardware and software company, current owner of the SNK video game brand and Neo Geo video game platform. The game was released in 1992 it was released in Japan and also in USA, the game was released for arcades an the Neogeo console. In 1994 in japan take another room for the Neo geo CD. There are also two ports for PS2, PSP and Wii published worldwide in 2008.
+
 
 TECHNICAL PROFILE   # # # # # # # # # # ATENTION!!!    THIS IS COPY-PASTED!!!   NEEDS TO BE CHANGED # # # # # # # # # # 
 
