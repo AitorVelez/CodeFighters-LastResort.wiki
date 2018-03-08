@@ -1,8 +1,19 @@
-Last Resort is a side scrolling shooter launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture. 
+Last Resort is a  launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture. 
 
 # GENRE 
 
-The game, as previously stated, 
+Last resort is a game classified as shooter within this genre is classified as a shoot 'em up (side scrolling shooter), a genre where the player character moves forward automatically, often in some type of spaceship or aircraft, destroying large numbers of enemies while trying to dont get hit with they're projectiles and evading obstacles. Shoot 'em ups are created to reward fast reactions and memorize levels and enemy attack patterns.
+
+
+
+This game can also classified on the bullet hell shooter, where almost the entire screen is covered with enemy bullets and the player have a huge amount of enemy projectiles to avoid.
+
+
+The first game of this genre was Spacewar!, developed in 1961 by Steve Rusell, but when the genre was starting to get know was in 1978 with Space Invaders, created by Tomohiro Nishikado.
+
+Shoot 'em ups were popular throughout the 1980s and early 1990s. In the mid-1990s, shoot 'em ups became a common genre. And the genre of Bullet hell was also starting to grow in the shooter games.
+ 
+
 
 # MARKET POSITIONING 
 
