@@ -24,9 +24,9 @@ Department | Member
 |:---:|:---|
 |**Management**|[*Aitor Velez*](https://github.com/AitorVelez)
 |**Art/Design**|[*Marc Doctor*](https://github.com/thedoctormarc)
-|**Code**|[Guillem Sanchez](https://github.com/GuillemSanchez)
-|**Code**|[Sebastian Lopez](https://github.com/Sebi-Lopez)
-|**Q&A**|[Roger Cano](https://github.com/RogerCano)
+|**Code**|[*Guillem Sanchez*](https://github.com/GuillemSanchez)
+|**Code**|[*Sebastian Lopez*](https://github.com/Sebi-Lopez)
+|**Q&A**|[*Roger Cano*](https://github.com/RogerCano)
 #### Management 
 Aitor Velez: Personal Github [here](https://github.com/AitorVelez)
 
