@@ -5,18 +5,18 @@
 
 | Character(picture)| Name| Behaviour|levels at which it appears|Hits|Points|
 | ------------- |:-------------:|:-------------:|:------------- |----|------|
-|               |Common bee(?)  | Straight set line |           | 1  | 100  |
-|               |Car            |               |Level 1        | 1  |100   |
-|               |Lamella        |               |               |  1 |100   |
-|               |Iron claw      |               |               | 
-|               |Gustav         |               |               | 
-|               |Red Bug        |               |               | 
-|               |Metal bee      |               |               |  ? |300   |
-|               |Bruken         |               |               | 
-|               |lvl2 boss      |               |               | 
-|               |lvl3 boss      |               |               | 
-|               |lvl4 boss      |               |               | 
-|               |King           |               |               | 
+|               |*Common bee(?)*  | Straight set line |           | 1  | 100  |
+|               |*Car*          |               |Level 1        | 1  |100   |
+|               |*Lamella*      |               |               |  1 |100   |
+|               |*Iron claw*    |               |               | 
+|               |*Gustav*       |               |               | 
+|               |*Red Bug*      |               |               | 
+|               |*Metal bee*    |               |               |  ? |300   |
+|               |*Bruken*       |               |               | 
+|               |*lvl2 boss*    |               |               | 
+|               |*lvl3 boss*    |               |               | 
+|               |*lvl4 boss*    |               |               | 
+|               |*King*         |               |               | 
 
 
 
