@@ -9,7 +9,7 @@
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.| 1, 2, 3, 4, 5| ? | 300|
 |               |**Lamella**      |               |               |  1 |100   |
 |               |**Iron claw**    |               |               | 
-|               |**Metal bee**    |               |               |  ? |300   |
+|               |**Metal bee**    |               |               |6|300   |
 |               |**Bruken**       |               |               | 
 |   |**Red Bug**|   |   |   |
 |   |**Gustvav**|   |   |   |
