@@ -21,7 +21,7 @@ The player controls a cyber jet with which has to complete 5 levels destroying t
 
 ## Responsibilities
 Department | Member
-|:---:|:---:|
+|:---:|:---|
 |**Management**|[*Aitor Velez*](https://github.com/AitorVelez)
 |**Art/Design**|[*Marc Doctor*](https://github.com/thedoctormarc)
 |**Code**|[*Guillem Sanchez*](https://github.com/GuillemSanchez)
