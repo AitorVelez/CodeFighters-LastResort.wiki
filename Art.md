@@ -34,7 +34,7 @@ _Last Resort crater_
 
 
 
-![](https://hg101.kontek.net/lastresort/comp1.png)
+![](https://hg101.kontek.net/lastresort/comp3.png)
 
 _Screenshot of the film: Akira_
 
