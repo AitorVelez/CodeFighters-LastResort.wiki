@@ -3,7 +3,7 @@
 
 ### Enemies and bosses
 
-| Character(picture)| Name| Behaviour|levels at which it appears|Hits|Points|
+| Character| Name| Behaviour|levels at which it appears|Hits|Points|
 | ------------- |:-------------:|:-------------:|:------------- |----|------|
 |  ![](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)             |**Common bee(?)**  | Straight set line |           | 1  | 100  |
 |               |**Car**         |               |Level 1        | 1  |100   |
