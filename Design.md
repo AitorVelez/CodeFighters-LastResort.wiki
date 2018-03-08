@@ -5,6 +5,7 @@
 
 | Character(picture)| Name| Behaviour|levels at which it appears|Hits|Points|
 | ------------- |:-------------:|:-------------:|:------------- |----|------|
+|               |Common bee(?)  | Straight set line |           | 1  | 100  |
 |               |Car            |               |Level 1        | 1  |100   |
 |               |Lamella        |               |               |  1 |100   |
 |               |Iron claw      |               |               | 
