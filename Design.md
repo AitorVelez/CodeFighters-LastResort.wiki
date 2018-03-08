@@ -3,7 +3,7 @@
 
 ### Enemies Stage 1
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
-|:-------------:|:-------------:|:-------------:|:------------- |:----:|:------:|
+|:-------------:|:-------------|:-------------:|:------------- |:----:|:------:|
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | Usually appear in group, and move in a straight line |           | 1  | 100  |
 |![Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/blue_car_01.png)|**Car**         |Unoffensive. Moves straight to the right of the screen, different speeds. |1        | 1  |100   |
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.| 1, 2, 3, 4, 5|5|300|
