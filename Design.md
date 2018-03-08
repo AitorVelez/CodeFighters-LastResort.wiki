@@ -19,15 +19,15 @@
 
 ### Enemies Stage 2 
 |Character|Name|Behaviour|Hits|Points|
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
 ### Enemies Stage 3
 |Character|Name|Behaviour|Hits|Points|
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
 ### Enemies Stage 4
 |Character|Name|Behaviour|Hits|Points|
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
 ### Enemies Stage 5
 |Character|Name|Behaviour|Hits|Points|
