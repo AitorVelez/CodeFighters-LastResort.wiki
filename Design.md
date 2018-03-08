@@ -9,30 +9,41 @@
 |               |**Lamella**      |               |               |  1 |100   |
 |               |**Iron claw**    |               |               | 
 |               |**Gustav**       |               |               | 
-|               |**Red Bug**      |               |               | 
 |               |**Metal bee**    |               |               |  ? |300   |
 |               |**Bruken**       |               |               | 
-|               |**lvl2 boss**    |               |               | 
-|               |**lvl3 boss**    |               |               | 
-|               |**lvl4 boss**    |               |               | 
-|               |**King**         |               |               | 
 
 ### Enemies Stage 2 
 |Character|Name|Behaviour|Hits|Points|
 |:---:|:---:|:---:|:---:|:---:|
+|   |**Red Bug**|   |   |   |
 |   |   |   |   |   |
+|   |   |   |   |   |
+|   |**Boss**|   |   |   |
+|   |   |   |   |   |
+
 ### Enemies Stage 3
 |Character|Name|Behaviour|Hits|Points|
 |:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |*Boss*|   |   |   |
 ### Enemies Stage 4
 |Character|Name|Behaviour|Hits|Points|
 |:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |**Boss**|   |   |   |
+
 ### Enemies Stage 5
 |Character|Name|Behaviour|Hits|Points|
 |---|---|---|---|---|
 |   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |**KING**|   |   |   |
+
 ### Items and powerups
 
 | Pow(picture)  | Name          |Description                                                  |
