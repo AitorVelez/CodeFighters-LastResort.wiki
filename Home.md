@@ -20,7 +20,9 @@ The player controls a cyber jet with which has to complete 5 levels destroying t
 ![](https://www.arcade-museum.com/images/118/1181242126124.png)
 
 ## Responsibilities
-
+Department | Member
+|:---:|:---|
+|**Management**|[**Aitor Velez**](https://github.com/AitorVelez)
 #### Management 
 Aitor Velez: Personal Github [here](https://github.com/AitorVelez)
 
