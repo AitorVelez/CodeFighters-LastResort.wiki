@@ -7,7 +7,7 @@
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | Usually appear in group, and move in a straight line |           | Stage 1...| 100  |
 |![Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/blue_car_01.png)|**Car**         |Unoffensive. Moves straight to the right of the screen, different speeds. |Stage 1        | 1  |100   |
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
-|               |**Lamella**      |               |               |  1 |100   |
+|               |**Lamella**      |               |Stages 1, 2, 3, 4, 5|  1 |100   |
 | |**Tank**| |Stage 1 |?|? |
 |               |**Iron claw**    |               |               | 
 |               |**Metal bee**    |               |               |6|300   |
