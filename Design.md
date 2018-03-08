@@ -8,7 +8,6 @@
 |               |**Car**         |               |Level 1        | 1  |100   |
 |               |**Lamella**      |               |               |  1 |100   |
 |               |**Iron claw**    |               |               | 
-|               |**Gustav**       |               |               | 
 |               |**Metal bee**    |               |               |  ? |300   |
 |               |**Bruken**       |               |               | 
 
@@ -25,7 +24,7 @@
 |Character|Name|Behaviour|Hits|Points|
 |:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |   |
-|   |   |   |   |   |
+|   |**Gustav**|   |   |   |
 |   |   |   |   |   |
 |   |*Boss*|   |   |   |
 ### Enemies Stage 4
