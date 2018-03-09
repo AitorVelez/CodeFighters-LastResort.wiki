@@ -8,6 +8,25 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 
 ## Analysis of each level
 
+LEVEL 1
+
+The first level starts with a spawn of common flying enemies and proceeds to introduce "jumpers". When the player gets to the tunnel, the screen fills up with enemies; then, by leaving it behind, the final part of the level becomes less complicated. 
+
+LEVEL 2
+
+As it begins, an elongated enemy shows up and follows the ship: having to confront it can be tedious. Moving on, a sequence of turrets awaits. It is indeed recommendable to use the full height of the screen. The boss' movement and attack is very limited in range. 
+
+LEVEL 3 
+
+A ship will appear multiple times and the user should be safe only if (s)he stays at the top. After destroying it, many enemies spawn and approach the spaceship in circles. Finally, the robot boss can be defeated by aiming to its red orb. 
+
+LEVEL 4 
+
+This level does not follow the general pattern. Instead, it focuses on making the user struggle with the screen size and movements. Therefore, it requires a refined technique. 
+
+LEVEL 5
+
+The player must make his way into the ship, where (s)he is quickly bombarded. Right after, it is posible to place yourself in a spot where you can avoid the ship's missiles and simultaneously eliminiate enemies. 
 ### Main Characters
 
 | Character     | Name          |
