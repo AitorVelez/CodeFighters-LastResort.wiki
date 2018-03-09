@@ -47,7 +47,7 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 |![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Azul.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Roja.png?raw=true)               |**L power**        |The L pick-up gives you lasers.                              | 
 |![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Azul.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Roja.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
 |![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20S.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
-|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)                    power**        |This will slow you down, so avoid it.                        |        
+|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
 
 ### Shooting fix enemies
 
