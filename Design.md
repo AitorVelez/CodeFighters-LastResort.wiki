@@ -8,6 +8,13 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 
 ## Analysis of each level
 
+### Main Characters
+
+| Character     | Name          |
+|:-------------:|:-------------:|
+|               | TZ-024        |
+|               | YS-024        |
+
 
 ### Enemies Stage 1
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
