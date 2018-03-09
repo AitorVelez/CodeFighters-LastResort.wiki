@@ -74,7 +74,8 @@ anything in the way.
 
 ## Gameplay
 
-The experience is divided in 5 levels. On each of them the player is inmediately thrown into the battle right from the start.  
+The experience is divided in 5 levels. On each of them the player is inmediately thrown into the battle right from the start. There is actually a pattern: firstly, low level enemies that can be avoided without struggle, then the user is tested by having to deal with "magnet" enemies, that is to say they follow the spaceship whenever it goes and they try to collide with it. At this point, the player should be using a power-up because noy only must (s)he eliminate them, but   also a spawn of misiles; both of them combined represent a major threat. Finally, the boss comes up.                 
+
 ## Controls
 
 The game controls are 1 joystick and 2 buttons per player. The movement of the spaceship can be controlled with the joystick along with the movement of the indestructible robot drone. The weapon of the spaceship can be shot with the button A. This weapon is unidirectional, meaning that it only can shoot to the right of the screen and horizontally. The weapon, as mentioned above, can be upgraded with three levels of three different types of firepower. Additionally, you can obtain extra speed collecting a power-up.
