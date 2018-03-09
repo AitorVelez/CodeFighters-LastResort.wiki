@@ -97,9 +97,34 @@ Effects:
 
 4. Lvl 4
 
+* [Ball with turrets laser sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
+* [Turret levitation sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/ruido_Fondo_Levitacion.wav)
+* [Boss 3 shots](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Boss/3_shoots.wav)
+* [Boss blue spheres sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Boss/blue%20spheres.wav)
+* [Boss opening sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Boss/opening%20large.wav)
+* [Boss opening and closing sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/Boss/opening_and_closing.wav)
+* [Shooting enemy laser sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/VAina_Laser/Shooting_Laser.wav)
+* [Enemy opening sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/VAina_Laser/opening.wav)
+* [Enemy getting away sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/enemigo%20alejandose/enemigo%20alejandose.wav)
+* [Spear sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/pincho%20saliendo/pincho%20saliendo.wav)
+* [Sphere turret shooting sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal%20central.wav)
+* [Sphere turret shooting sound 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal.wav)
 
+5. Lvl 5
 
-We want to thank all the groups that worked on the Last Resort project, the collaboration with them was crutial to obtain SFX sounds and sprites.
+* [Shooting laser from ground](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Laser%20en%20pared/shooting%20laser.wav)
+* [Laser spawning sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Lasers/lasers%20spawning.wav)
+* [Laser travelling sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Lasers/lasers%20traveling.wav)
+* [Asteroid appearing sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Meteor/appear.wav)
+* [Destroying an asteroid sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Meteor/destroy.wav)
+* [Robot walking sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Robot/walk.wav)
+* [Rocket launcher sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Rocket%20launcher/rocket.wav)
+* [Torpedo sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/Torpedo/torpedo.wav)
+* [Back motor shooting sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/back%20motor/back%20motor%20shooting.wav)
+* [Glass fireball sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/fireball%20glass/fireball.wav)
+* [Structure falling sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/structure/structure%20falling.wav)
+
+We want to thank all the groups that worked on the Last Resort project, they helped a lot when it comes to obtaining SFX sounds and sprites.
 
 [Last Resort collaboration repository](https://github.com/dusthandler/CITM_Proyecto_1)
 
