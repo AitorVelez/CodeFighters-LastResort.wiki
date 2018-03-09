@@ -7,13 +7,13 @@ The plot is set in a future time where humans have to battle against machinery. 
 
 We weren't able to find the concept art of this game. However, these are some black and white original designs extracted from a manual; all of them show enemies:  
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy%202.png)
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy%202.png)
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/enemies%202.png)
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemies%201.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/enemies%202.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemies%201.png)
+
+
 
 We will now feature some related  pieces: 
 
