@@ -2,7 +2,7 @@ All the sound effects and melodies in the game were carefully produced in order 
 
 Also you can listen to all the songs in the game just by changing the difficulty in the start of the game, as each difficulty will show each stage music. In this location we will feature the the game's soundtracks.
 
-Music:
+**Music:**
 1. [[Jack to the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/02%20-%20Jack%20to%20the%20Metro%20(Stage%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays at the start of stage 1)
 2. [[Vice](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/03%20-%20Vice%20(Boss%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav)] - (song that plays when entering the stage 1 bossfight)
 3. [[The ruins of the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/05%20-%20The%20Ruins%20of%20Metro%20(Stage%202)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays when entering stage 2)
@@ -21,7 +21,7 @@ Music:
 16. [Game over song](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/16%20-%20Game%20Over%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav) - (plays when you loose)
 17. [[Flower dancing](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/17%20-%20Flower%20Dancing%20(Ranking)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav)] - (plays when checking at the ranking scores)
 
-Effects:
+**Effects:**
 
 * [Insert coin sound effect](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
 * [Tutorial sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/002.%20Tutorial.wav)
