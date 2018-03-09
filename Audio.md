@@ -42,11 +42,66 @@ Effects:
 * [Rocket launcher explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/017.%20Rocket%20launcher%20-%20explotding.wav)
 * [Damage upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/018.%20Damage%20upgrade.wav)
 * [Movement speed upgrade](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/019.%20Move%20speed%20upgrade.wav)
+
+1. Lvl 1
+
 * [Boss explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/020.%20Boss%20explosion%20-%20center.WAV)
 * [Boss turn around](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)
 * [Score sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/022.%20Score.WAV)
 * [Score completed](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/023.%20Score%20completed.wav)
 * [Movement speed downgrade sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/024.%20Move%20speed%20downgrade.wav)
+* [Mini boss lvl 1 sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/101.%20Robot%20(mini%20boss).wav)
+* [Flying samurai sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/102.%20Flying%20samurais.wav)
+* [Car explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/103.%20Car%20explosion.wav)
+* [Tank engine sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/104.%20Tank%20-%20Engine.wav)
+* [Tank shot sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/105.%20Tank%20-%20Shot.wav)
+* [Boss growing](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/106.%20Boss1%20-%20Growing.wav)
+* [Boss attack sound 1](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/107.%20Boss1%20-%20Attack%201.wav)
+* [Boss attack sound 2](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/108.%20Boss1%20-%20Attack%202.wav)
+* [Boss charge attack sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/109.%20Boss%201%20-%20Attack%203%20(charge).wav)
+* [Boss fall attck sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/110.%20Boss%201%20-%20Attack%203%20(fall).wav)
+* [Boss attack 3 explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav)
+
+2. Lvl 2
+
+[Spawn kamikaze sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
+* [Kamikaze combustion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)
+* [Ship immersion](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/203.%20Ship%20immersion.wav)
+* [Ship emerging from water](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
+* [Snake enemy sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/205.%20Snake%20(emerging).wav)
+* [Snake entering the water sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/207.%20Snake%20(getting%20into%20the%20water).wav)
+* [Gunner sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/208.%20Gunner.wav)
+* [Spider tank attack 1 sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/209.%20Spider%20tank%20-%20Attack%20-%201.wav)
+* [Spider tank attack 2 sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/210.%20Spider%20tank%20-%20Attack%20-%202.wav)
+* [Boss attack 1 sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
+* [Boss attack 2 sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
+
+3. Lvl 3
+
+* [Boss falling on the ground sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)
+* [Boss flying attack sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)
+* [Boss moving sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/when%20the%20boss%20moves%20himself%20from%20right%20to%20left%20and%20reverse%20flying.wav)
+* [Mini boss laser opening and shooting sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/ABRIRSE%2BLASER.wav)
+* [Appear, dissapear, and jump boss sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/Laser%20shoot's%20mini%20boss/APARECER%2C%20DESAPARECER%20Y%20SALTAR.wav)
+* [G pickup explosion sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/WHEN%20YOU%20HAVE%20BOMBS%20WITH%20THE%20'G'%20PICKUP/Explosion.wav)
+* [Ship emerging from water sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/battleship/emerge%20from%20the%20water/EMERGE.wav)
+* [Grey missiles launching sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/battleship/grey%20missiles/launch.wav)
+* [Grey missiles exploding sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/battleship/grey%20missiles/explosion.wav)
+* [Jumper explosion sound (no water)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/His%20oen%20explosion.wav)
+* [Jumper jump sound (no water)](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/jumper%20enemy%20zone%20with%20out%20water/jump.wav)
+* [Red cabine jump from bettleship sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20BATTLESHIP.wav)
+* [Red cabine jump from water](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/red%20cabine%20enemy/JUMP%20OFF%20THE%20WATER/JUMP%20FROM%20WATER.wav)
+* [Red cabine shooting sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/red%20cabine%20enemy/SHOOT/shoot.wav)
+* [Darck rocket launch sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/DARK%20GREY%20ROCKET%20LAUNCH.wav)
+* [Dark rockets explosion sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/EXPLOSION%20OF%20THE%20GREY%20ROCKETS.wav)
+
+4. Lvl 4
+
+
+
+We want to thank all the groups that worked on the Last Resort project, the collaboration with them was crutial to obtain SFX sounds and sprites.
+
+[Last Resort collaboration repository](https://github.com/dusthandler/CITM_Proyecto_1)
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
