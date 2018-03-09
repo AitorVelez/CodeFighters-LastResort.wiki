@@ -1,8 +1,7 @@
-Last Resort is a  launched for Neo-Geo in 1992. The game was developed by SNK, a japanese company which competed against titles such as Gradius or R-Type. Despite being generic and cliché, Last Resort does actually offer a unique atmosphere of devastation, that derives from pop culture. 
 
-
-# Gollim, en PROCESO, pls no tocar
 # GENRE 
+
+
 
 Last resort is a game classified as shooter within this genre is classified as a shoot 'em up (side scrolling shooter), a genre where the player character moves forward automatically, often in some type of spaceship or aircraft, destroying large numbers of enemies while trying to dont get hit with they're projectiles and evading obstacles. Shoot 'em ups are created to reward fast reactions and memorize levels and enemy attack patterns.
 
