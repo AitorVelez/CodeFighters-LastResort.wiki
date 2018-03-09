@@ -9,8 +9,11 @@ Last resort is a game classified as shooter within this genre is classified as a
 
 This game can also classified on the bullet hell shooter, where almost the entire screen is covered with enemy bullets and the player have a huge amount of enemy projectiles to avoid.
 
+!["Bullet Hell"](http://i45.tinypic.com/dp9yq0.png)
 
 The first game of this genre was Spacewar!, developed in 1961 by Steve Rusell, but when the genre was starting to get know was in 1978 with Space Invaders, created by Tomohiro Nishikado.
+
+![Space Invaders](https://www.lense.fr/wp-content/uploads/2011/06/91435_aa-expo-space-invader-a-la-generale-610x605.jpg)
 
 Shoot 'em ups were popular throughout the 1980s and early 1990s. In the mid-1990s, shoot 'em ups became a common genre. And the genre of Bullet hell was also starting to grow in the shooter games.
  
@@ -20,7 +23,11 @@ Shoot 'em ups were popular throughout the 1980s and early 1990s. In the mid-1990
 
 The game competed against titles such as Gradius or R-Type, games that are the same genre and some ideas of this games where implemented in last resort like the R-type power ball. 
 
+
+
 Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a monthly American video game magazine. It offers video game news, coverage of industry events, editorial content, and product reviews.), in the rewiew they comment that the game has impressive graphics and sounds but also have moments of lag and extremely short length, they gave it only 5.25 out of 10.
+
+![Example of the rewiewer](http://www.vintagecomputing.com/wp-content/egm_may_1993.jpg)
 
 
 # HISTORY 
@@ -30,7 +37,7 @@ Last resort is a videogame developed and released by SNK a Japanese video game h
 
 ## TECHNICAL PROFILE
 
-The following characteristics are about Last resort in a arcade:
+The following characteristics are about Last resort in a Neogeo:
 
 **Name:** Last Resort
 
@@ -74,6 +81,9 @@ _Buttons:_ 2 [Fire|Adjust Pod Movement]
 **Cabinet Styles:**
 
 -Upright/Standard
+
+
+![NeogeoArcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)           
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
