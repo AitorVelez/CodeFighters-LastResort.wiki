@@ -124,11 +124,12 @@ Effects:
 * [Glass fireball sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/fireball%20glass/fireball.wav)
 * [Structure falling sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/LVL_5/structure/structure%20falling.wav)
 
+**WE DO NOT OWN ANYTHING**
+
 We want to thank all the groups that worked on the Last Resort project, they helped a lot when it comes to obtaining SFX sounds and sprites.
 
 [Last Resort collaboration repository](https://github.com/dusthandler/CITM_Proyecto_1)
 
-**WE OWN NOTHING**
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
