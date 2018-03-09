@@ -28,7 +28,7 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 |![Tank](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/tank.png)|**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 |![Metal bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/bee.png)|**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
 ||**Red Lamella**|It's the same as Lamella, but way harder to kill and most importantly it does not disappear. It keeps chasing the player untill its killed. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?|300|
-||**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth.|Stage 1|?|5000| 
+|![Bruken](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Boss%20Lvl%201.png?raw=true)|**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth.|Stage 1|?|5000| 
 ||**Red Bug**|   |   |   |
 ||**Gustvav**|   |   |   |
 ||**Boss 1**|   |1|   |
@@ -47,11 +47,11 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 |![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Azul.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20L/Roja.png?raw=true)               |**L power**        |The L pick-up gives you lasers.                              | 
 |![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Azul.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Roja.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
 |![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20S.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
-|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)               |**Z power**        |This will slow you down, so avoid it.                        |        
+|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)                    power**        |This will slow you down, so avoid it.                        |        
 
 ### Shooting fix enemies
 
-|Picture        |               |
+|Picture        |Behaviour      |
 |:-------------:|:-------------:|
 |               |               |
 |               |               |
