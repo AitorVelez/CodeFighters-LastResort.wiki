@@ -3,7 +3,7 @@
 
 
 
-Last resort is a game classified as shooter within this genre is classified as a shoot 'em up (side scrolling shooter), a genre where the player character moves forward automatically, often in some type of spaceship or aircraft, destroying large numbers of enemies while trying to dont get hit with they're projectiles and evading obstacles. Shoot 'em ups are created to reward fast reactions and memorize levels and enemy attack patterns.
+Last resort is a game classified as shooter within this genre is classified as a shoot 'em up (side scrolling shooter), a genre where the player character moves forward automatically, often in some type of spaceship or aircraft, destroying large numbers of enemies while trying to dont get hit with their projectiles and evading obstacles. Shoot 'em ups are created to reward fast reactions and memorize levels and enemy attack patterns.
 
 
 
