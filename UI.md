@@ -24,7 +24,7 @@ While we are playing we can see the HUD. In both top corners we can see player's
 
 
 
-![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/UI%201p%20and%202p/UI%202p.png?raw=true)
+![HUD](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/UI%201p%20and%202p/UI.png?raw=true)
 
 _HUD_
 
