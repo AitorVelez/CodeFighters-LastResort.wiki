@@ -16,7 +16,8 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 |               | YS-024        |
 
 
-### Enemies Stage 1
+### Enemies and Bosses
+
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
 |![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | They move in a straight horizontal line from right to left.|Stage 1...|1| 100  |
@@ -47,6 +48,21 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 |![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Azul.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20G/Caja%20Roja.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
 |![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20S.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
 |![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)               |**Z power**        |This will slow you down, so avoid it.                        |        
+
+### Shooting fix enemies
+
+|Picture        |               |
+|:-------------:|:-------------:|
+|               |               |
+|               |               |
+|               |               |
+|               |               |
+|               |               |
+|               |               |
+|               |               |
+
+
+
 
 #### NOTE: Blue vs. Red power
 ***
