@@ -128,5 +128,7 @@ We want to thank all the groups that worked on the Last Resort project, they hel
 
 [Last Resort collaboration repository](https://github.com/dusthandler/CITM_Proyecto_1)
 
+**WE OWN NOTHING**
+
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
