@@ -29,29 +29,52 @@ Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a mon
 Last resort is a videogame developed and released by SNK a Japanese video game hardware and software company, current owner of the SNK video game brand and Neo Geo video game platform. The game was released in 1992 it was released in Japan and also in USA, the game was released for arcades an the Neogeo console. In 1994 in japan take another room for the Neo geo CD. There are also two ports for PS2, PSP and Wii published worldwide in 2008.
 
 
-TECHNICAL PROFILE   # # # # # # # # # # ATENTION!!!    THIS IS COPY-PASTED!!!   NEEDS TO BE CHANGED # # # # # # # # # # 
+## TECHNICAL PROFILE
 
-Name: Last Resort
-Manufacturer: SNK
-Year: 1992
-Type: Videogame
-Class: Wide Release
-Genre: Shooter
-Monitor:
-Orientation: Horizontal
-Type: Raster: Standard Resolution
-CRT: Color
-Conversion Class: Neo Geo MVS
-Number of Simultaneous Players: 2
-Maximum number of Players: 2
-Gameplay: Joint
-Control Panel Layout: Multiple Player
-Controls:
-Joystick: 8-way
-Buttons: 2 [Fire|Adjust Pod Movement]
-Sound: Amplified Either (Mono or Stereo)
-Cabinet Styles:
-Upright/Standard
+The following characteristics are about Last resort in a arcade:
+
+**Name:** Last Resort
+
+**Manufacturer:** SNK
+
+**Year:** 1992
+
+**Type:** Videogame
+
+**Class:** Wide Release
+
+**Genre:** Shooter
+
+**Monitor:** None
+
+**Orientation:** Horizontal
+
+**Type:** _Raster:_ Standard Resolution
+
+**CRT:** Color
+
+**Conversion Class:** Neo Geo MVS
+
+**Number of Simultaneous Players:** 2
+
+**Maximum number of Players:** 2
+
+**Gameplay:** Joint
+
+**Control Panel Layout:** Multiple Player
+
+****Controls:****
+
+
+_Joystick:_ 8-way
+
+_Buttons:_ 2 [Fire|Adjust Pod Movement]
+
+**Sound:** Amplified Either (Mono or Stereo)
+
+**Cabinet Styles:**
+
+-Upright/Standard
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)           
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
