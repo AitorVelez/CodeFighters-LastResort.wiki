@@ -18,11 +18,11 @@ We weren't able to find the concept art of this game. However, these are some bl
 
 We will now feature some related  pieces: 
 
-![Original Cover](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Cover.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedCover.png)
 
 Original cover
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/cameo.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedCameo.png)
 
 A "cameo"
 
@@ -33,7 +33,7 @@ Apparently, some of the backgrounds are an obvious reference to the anime "Akira
 
 _Screenshot of the film: Akira_
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Buildings.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortBuildings.png)
 
 _Background of level 1 Last Resort_
 
@@ -44,7 +44,7 @@ _Background of level 1 Last Resort_
 
 _Akira crater_
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/crater.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortCrater.png)
 
 _Last Resort crater_
 
@@ -56,7 +56,7 @@ _Last Resort crater_
 
 _Screenshot of the film: Akira_
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/destroyedbuildings.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedDestroyedCity.png)
 
 _Background of level 2 Last Resort_
 
