@@ -25,7 +25,7 @@ The game competed against titles such as Gradius or R-Type, games that are the s
 
 
 
-Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a monthly American video game magazine. It offers video game news, coverage of industry events, editorial content, and product reviews.), in the rewiew they comment that the game has impressive graphics and sounds but also have moments of lag and extremely short length, they gave it only 5.25 out of 10.
+Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a monthly American video game magazine. It offers video game news, coverage of industry events, editorial content, and product reviews.), in the rewiew they comment that the game has impressive graphics and sounds but also have moments of lag and extremely short length, they gave it only 5.25 out of 10. In any case, fans tend to rate Last Resort gameplay higher than that of R-Type or Pulstar. 
 
 ![Example of the rewiewer](http://www.vintagecomputing.com/wp-content/egm_may_1993.jpg)
 
