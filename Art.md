@@ -36,7 +36,7 @@ Apparently, some of the backgrounds are an obvious reference to the anime "Akira
 
 _Screenshot of the film: Akira_
 
-![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Buildings.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Buildings.png)
 
 _Background of level 1 Last Resort_
 
