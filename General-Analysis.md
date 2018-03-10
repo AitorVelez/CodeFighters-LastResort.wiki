@@ -32,7 +32,7 @@ Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a mon
 
 # HISTORY 
 
-Last resort is a videogame developed and released by SNK a Japanese video game hardware and software company, current owner of the SNK video game brand and Neo Geo video game platform. The game was released in 1992 it was released in Japan and also in USA, the game was released for arcades an the Neogeo console. In 1994 in japan take another room for the Neo geo CD. There are also two ports for PS2, PSP and Wii published worldwide in 2008.
+Last resort is a videogame developed and released by SNK a Japanese video game hardware and software company, current owner of the SNK video game brand and Neo Geo video game platform. The game was released in 1992 both in Japan and the USA, specifically for arcades and the Neogeo console. In 1994 (Japan) appeared another rom for the Neo geo CD. There are also two ports for PS2, PSP and Wii published worldwide in 2008.
 
 
 ## TECHNICAL PROFILE
