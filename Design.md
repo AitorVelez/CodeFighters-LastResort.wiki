@@ -49,7 +49,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![Tank](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/tank.png)|**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 |![Metal bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/bee.png)|**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
 |![Red Lamella img](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Minion.png?raw=true)|**Red Lamella**|It's the same as Lamella, but way harder to kill and most importantly it does not disappear. It keeps chasing the player untill its killed. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?|300|
-|![Bruken](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Boss%20Lvl%201.png?raw=true)|**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth. Its weak point is in the mentioned core. |Stage 1|?|5000| 
+|![RB](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/RedBugLVL4.png?raw=true)|**Red Bug**|   |   |   |
 ||**Enemy 01**|In first place they play through the "background" to "approach" the space ship, showing their height on the screen. When they are near (same distance as the spaceship) then they propulse themselves to the left of the screen in a straight line.|Stage 2|1|100|
 ||**Enemy 02**|They spawn from a hangar. They ascend or descend (as they appear both on the top or the bottom of the screen) to the height of the player and then they fastly fly forward(left of the screen). In their ascension/descension, they don't reach the other edge of the screen so there is a "free" spot for the player there.|Stage 2|1|200|
 ||**Gustav**|This enemy with worm-like appearence, emerges from the sea. It follows the player throught the screen. He can rest the chase for a moments by diving in the water for trying it again in a moment. Its weak point is in the head.  |Stage 2|?|1000|
@@ -57,8 +57,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**SmartTank**|This tank can be either on the top or on the bottom of the tunnel. It launches pairs of targeted missiles. These ones keep on changing their direction targetting the spaceship, and if they are not able to kill it after a while, they fly out of screen in the last direction they where pointing.|Stage 2|17|500|
 ||**Mechanical Crab (Boss 2)**|This boss has 3 sets of attack. The first one    |2|   |
 |||||||
-||**Red Bug**|   |   |   |
-||**Boss 1**|   |1|   |
+|![Bruken](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Boss%20Lvl%201.png?raw=true)|**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth. Its weak point is in the mentioned core. |Stage 1|?|5000| 
 ||**Boss 3**|   |3|   |
 ||**Boss 4**|   |4|   |
 ||**KING**|   |5|   |
