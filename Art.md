@@ -7,16 +7,13 @@ The plot is set in a future time where humans have to battle against machinery. 
 
 We weren't able to find the concept art of this game. However, these are some black and white original designs extracted from a manual; all of them show enemies:  
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemies2Resized.png)
 
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/EnemiesResized.png)
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemy%202.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedEnemy.png)
 
-
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/enemies%202.png) 
-
-
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Enemies%201.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedEnemy2.png)
 
 
 We will now feature some related  pieces: 
@@ -32,7 +29,7 @@ A "cameo"
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
 
-![Akira](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f636f6d70312e706e67.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCity.png)
 
 _Screenshot of the film: Akira_
 
@@ -43,8 +40,7 @@ _Background of level 1 Last Resort_
 
 
 
-
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f637261746572312e706e67.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCrater.png)
 
 _Akira crater_
 
