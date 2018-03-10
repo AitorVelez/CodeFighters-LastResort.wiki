@@ -55,8 +55,8 @@ _Last Resort crater_
 
 
 
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/AkiraBuildings.png)
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f636f6d70332e706e67.png)
 
 _Screenshot of the film: Akira_
 
