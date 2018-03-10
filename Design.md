@@ -53,7 +53,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**Enemy 01**|In first place they play through the "background" to "approach" the space ship, showing their height on the screen. When they are near (same distance as the spaceship) then they propulse themselves to the left of the screen in a straight line.|Stage 2|1|100|
 ||**Enemy 02**|They spawn from a hangar. They ascend or descend (as they appear both on the top or the bottom of the screen) to the height of the player and then they fastly fly forward(left of the screen). In their ascension/descension, they don't reach the other edge of the screen so there is a "free" spot for the player there.|Stage 2|1|200|
 ||**Gustvav**|This kind-of-worm enemy appears from the sea. It follows the player throught the screen. He can rest the chase for a moments by diving in the water for trying it again in a moment. Its weak point is in the head.  |Stage 2|   |1000|
-||**Barrels**|
+||**Barrels**|This enemy 
 ||**Red Bug**|   |   |   |
 
 ||**Boss 1**|   |1|   |
