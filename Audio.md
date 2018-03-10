@@ -24,7 +24,7 @@ Also you can listen to all the songs in the game just by changing the difficulty
 **Effects:**
 
 * [Insert coin sound effect](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
-* [Tutorial sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/002.%20Tutorial.wav)
+* [Tutorial sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/002.%20Tutorial.wav)
 * [Cinematic sounds](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/003.%20Cinematic.wav)
 * [Shot sound](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/004.%20Shot%20-%20center.wav)
 * [Player's death](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/Audio/Sound%20effects/SFX/General/005.%20Death.wav)
