@@ -88,7 +88,7 @@ Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm
 
 Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec
 
-![Memory Card](https://en.wikipedia.org/wiki/Neo_Geo_(system)#/media/File:Neo-Geo-Memory-Card.jpg)
+![Memory Card](https://www.picclickimg.com/d/l400/pict/311999193870_/SNK-Neo-Geo-AES-Memory-Card-Japan-c.jpg)
 
 ### Last Resort:
 
