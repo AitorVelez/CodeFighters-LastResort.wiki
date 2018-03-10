@@ -41,7 +41,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
-|![Common Bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Common bee(?)**  | They move in a straight horizontal line from right to left.|Stage 1, 2, 3, 4, 5|1| 100  |
+|![Bumblebee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Bumble bee**|They move in a straight horizontal line from right to left.|Stage 1, 2, 3, 4, 5|1| 100  |
 |![Iron Craw](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/iron_craw.png)|**Iron claw**|It spawns little drones that follow the Space Ship for a period of time. Ends up going out of screen through the left if not killed.|Stage 1 ..?|35(?)|1000| 
 |![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
 |![Helper](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/power_up_dropper.png)|**Helper ??**|It goes up and down, while crossing the screen from right to left. It drops a power up when killed.|1|100|
