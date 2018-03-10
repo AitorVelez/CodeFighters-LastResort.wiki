@@ -35,9 +35,61 @@ Last Resort got some reviews, one of them was of Electronic Gaming Monthly(a mon
 Last resort is a videogame developed and released by SNK a Japanese video game hardware and software company, current owner of the SNK video game brand and Neo Geo video game platform. The game was released in 1992 both in Japan and the USA, specifically for arcades and the Neogeo console. In 1994 (Japan) appeared another rom for the Neo geo CD. There are also two ports for PS2, PSP and Wii published worldwide in 2008.
 
 
+
+
 ## TECHNICAL PROFILE
 
-The following characteristics are about Last resort in a Neogeo:
+
+The following characteristics are about the Neo Geo System, the main console for which the game was taken.
+
+### Hardware:
+
+2 joystiks and four-button layout type like MVS cabinet. On the arcades machines you can save the game in a memory card, with this memory card you can continue the game in the SNK home console Neogeo.
+
+The arcade version of the videogame hardware is called Multi Video System (MVS), and it can have up to 6-slots differing in the amount of game cartridges loaded into the machine at the time. This system in the console versions is called Advanced Entertainment System (AES). Both systems can execute identical machine code, so the user can move EPROMs between both console.
+
+The ROM size is up to 330 megabits, this original ROM size specification was later enhanced on cartridges with bank switching memory technology, increasing the maximum cartridge size to around 716 megabits.
+
+**CPU:**
+
+Main CPU: Motorola 68000
+Co-processor: Zilog Z80 (used as audio controller)     
+
+**RAM:**
+
+Total: 214 KB
+CPU RAM: 64 KB (Motorola)
+         2 KB (Zilog)
+Video RAM: 84 KB
+Battery-backup: 64 KB
+
+**Video:**
+
+SNK system draw the sprites in vertical strips of 16 pixel wide, thw sprites can be up to 512 pixels tall, and can draw a total of 380 sprites on the screen at a time.
+
+The graphic data bus is 24-bit
+
+Display resolution: 320x224 px
+
+Color palette: 16 bit (65,535)
+
+maximum colors on screen: 4096
+
+
+**Sound**
+
+Sound chip Yamaha YM2610 working also with Yamaha YM3016 sound chip.
+
+**Dimensions:**
+
+Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm.
+
+**Storage:**
+
+Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec
+
+
+The following characteristics are about Last Resort:
 
 **Name:** Last Resort
 
