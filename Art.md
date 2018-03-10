@@ -21,7 +21,7 @@ We weren't able to find the concept art of this game. However, these are some bl
 
 We will now feature some related  pieces: 
 
-![Original Cover](https://raw.githubusercontent.com/thedoctormarc/Repos/master/Cover.png)
+![Original Cover](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/Cover.png)
 
 Original cover
 
@@ -44,11 +44,11 @@ _Background of level 1 Last Resort_
 
 
 
-![](https://hg101.kontek.net/lastresort/crater1.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f637261746572312e706e67.png)
 
 _Akira crater_
 
-![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/crater.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/crater.png)
 
 _Last Resort crater_
 
@@ -56,11 +56,11 @@ _Last Resort crater_
 
 
 
-![](https://hg101.kontek.net/lastresort/comp3.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f636f6d70332e706e67.png)
 
 _Screenshot of the film: Akira_
 
-![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/destroyedbuildings.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/destroyedbuildings.png)
 
 _Background of level 2 Last Resort_
 
