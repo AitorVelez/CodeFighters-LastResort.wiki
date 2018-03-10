@@ -80,11 +80,14 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |:-------------:|:------------- |:------------------------:|
 |![TurretLVL2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/turretLVL2.png?raw=true)|               |2                          |
 |![TurrLVL3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/ShipTurretLVL3.png?raw=true)               |               |3                          |
-|               |               |                          |
-|               |               |                          |
-|               |               |                          |
-|               |               |                          |
-|               |               |                          |
+|![turr4](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/BigRotaryLVL4.png?raw=true)               |               |4                          |
+|![sandwich](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/OpenCloseEnemyLVL4.png?raw=true)               |               |4                          |
+|![Ciliner](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/EmergingCylinderLVL4.png?raw=true)               |               |4                          |
+|![Turret5.1](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret1LVL5.png?raw=true)               |               |5                          |
+|![Turret5.2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret2LVL5.png?raw=true)               |               | 5                         |
+|![Turret5.3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret3LVL5.png?raw=true)               |               |  5                        |
+|![Turret5.4](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret4LVL5.png?raw=true)               |               |   5                       |
+|![Turret 5.5](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret5LVL5.png?raw=true)               |               |    5                      |
 
 
 
