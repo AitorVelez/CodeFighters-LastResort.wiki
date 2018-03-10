@@ -88,6 +88,9 @@ Console dimensions are 325x237x60 mm and controller dimensions are 280x190x95 mm
 
 Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec
 
+![Memory Card](https://en.wikipedia.org/wiki/Neo_Geo_(system)#/media/File:Neo-Geo-Memory-Card.jpg)
+
+### Last Resort:
 
 The following characteristics are about Last Resort:
 
