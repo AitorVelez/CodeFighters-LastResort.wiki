@@ -31,7 +31,7 @@ Apparently, some of the backgrounds are an obvious reference to the anime "Akira
 
 ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCity.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortBuildings.png)
 
-Screenshot of the film: Akira                                           Background of level 1 Last Resort
+_Left side: Akira ; right side: Last resort_
 
 
 
@@ -39,7 +39,7 @@ Screenshot of the film: Akira                                           Backgrou
 ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCrater.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortCrater.png)
 
 
-Akira crater                                                                   Last Resort crater
+_Left side: Akira ; right side: Last resort_
 
 
 
@@ -48,7 +48,7 @@ Akira crater                                                                   L
 
 
 
-Screenshot of the film: Akira                                              Background of level 2 Last Resort
+_Left side: Akira ; right side: Last resort_
 
 
 
