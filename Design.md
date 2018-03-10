@@ -59,7 +59,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**Mechanical Crab (Boss 2)**|This boss has 3 sets of attack. The first one    |2|   | 
 ||**Boss 3**|   |3|   |
 ||**Boss 4**|   |4|   |
-||**KING**|   |5|   |
+||**Robotic Alien**|   |5|   |
 
 
 
