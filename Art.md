@@ -29,26 +29,26 @@ A "cameo"
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCity.png)![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortBuildings.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCity.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortBuildings.png)
 
-_Screenshot of the film: Akira_                                           _Background of level 1 Last Resort_
-
-
-
-
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCrater.png)![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortCrater.png)
-
-
-_Akira crater_                                                                   _Last Resort crater_
+Screenshot of the film: Akira                                           Background of level 1 Last Resort
 
 
 
 
-![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/AkiraBuildings.png)![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedDestroyedCity.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCrater.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortCrater.png)
+
+
+Akira crater                                                                   Last Resort crater
 
 
 
-_Screenshot of the film: Akira_                                              _Background of level 2 Last Resort_
+
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/AkiraBuildings.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedDestroyedCity.png)
+
+
+
+Screenshot of the film: Akira                                              Background of level 2 Last Resort
 
 
 
