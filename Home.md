@@ -28,6 +28,7 @@ Department | Member
 |**Code**|[*Sebastian Lopez*](https://github.com/Sebi-Lopez)
 |**Q&A**|[*Roger Cano*](https://github.com/RogerCano)
 
+![Team photo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Team%20Photo/CodeFighters.jpeg?raw=true)
 
 ## Links:
 
