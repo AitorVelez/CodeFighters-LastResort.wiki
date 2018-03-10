@@ -27,22 +27,6 @@ Department | Member
 |**Code**|[*Guillem Sanchez*](https://github.com/GuillemSanchez)
 |**Code**|[*Sebastian Lopez*](https://github.com/Sebi-Lopez)
 |**Q&A**|[*Roger Cano*](https://github.com/RogerCano)
-#### Management 
-Aitor Velez: Personal Github [here](https://github.com/AitorVelez)
-
-
-#### Art/Design 
-Marc Doctor: Personal Github [here](https://github.com/thedoctormarc)
-
-
-#### Code
-Guillem Sanchez: Personal Github [here](https://github.com/GuillemSanchez)
-
-Sebastian Lopez: Personal Github [here](https://github.com/Sebi-Lopez)
-
-
-#### Q&A
-Roger Cano: Personal Github [here](https://github.com/RogerCano)
 
 
 ## Links:
