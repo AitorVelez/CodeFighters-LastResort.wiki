@@ -33,8 +33,8 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 
 | Character     | Name          |
 |:-------------:|:-------------:|
-|               | TZ-024        |
-|               | YS-024        |
+|![P1](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Main%20characters/Player1.png?raw=true)               | TZ-024        |
+|![P2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Main%20characters/Player2.png?raw=true)               | YS-024        |
 
 
 ### Enemies and Bosses
