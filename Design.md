@@ -55,7 +55,6 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**Gustvav**|This kind-of-worm enemy appears from the sea. It follows the player throught the screen. He can rest the chase for a moments by diving in the water for trying it again in a moment. Its weak point is in the head.  |Stage 2|   |1000|
 ||**Barrels**|This enemy 
 ||**Red Bug**|   |   |   |
-
 ||**Boss 1**|   |1|   |
 ||**Boss 2**|   |2|   |
 ||**Boss 3**|   |3|   |
@@ -78,8 +77,8 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 
 |Picture        |Behaviour      |Stages at which it appears|
 |:-------------:|:------------- |:------------------------:|
-|![TurretLVL2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/turretLVL2.png?raw=true)|               |2                          |
-|![TurrLVL3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/ShipTurretLVL3.png?raw=true)               |               |3                          |
+|![TurretLVL2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/turretLVL2.png?raw=true)|The road becomes narrow and we find that at the top and the bottom of the screen is full of these turrets, they shot small autoguided fireballs. The speed of the shoot is not very fast, but the big quantity of turrets put you in a dangerous situation.|2                          |
+|![TurrLVL3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/ShipTurretLVL3.png?raw=true)|These turrets behave in a similar way as the previous one does. They shot autoguided fireballs, but in this level the speed of the bullets has been increased.These turrets are situated at the top of the ship.|3                          |
 |![turr4](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/BigRotaryLVL4.png?raw=true)               |               |4                          |
 |![sandwich](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/OpenCloseEnemyLVL4.png?raw=true)               |               |4                          |
 |![Ciliner](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/EmergingCylinderLVL4.png?raw=true)               |               |4                          |
