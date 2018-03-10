@@ -25,7 +25,7 @@ We will now feature some related  pieces:
 
 Original cover
 
-![](https://raw.githubusercontent.com/thedoctormarc/Repos/master/cameo.png)
+![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/cameo.png)
 
 A "cameo"
 
