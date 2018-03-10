@@ -52,5 +52,10 @@ When we have finished the game, the game restarts, but the score is mantained.
 
 ![Game over](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20over/GameOver.png?raw=true) ![game end](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20end/GameEnd.png?raw=true)
 
+After seeing this screen the game restarts. If you pass another time all the levels, you will finish the game, and new IA will appear. Two texts will explain us how the history finishes.
+
+![final story1](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20end/lresort009.png?raw=true) ![FinalStory2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20end/lresort013.png?raw=true)
+
+In the end the credits will appear.
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
