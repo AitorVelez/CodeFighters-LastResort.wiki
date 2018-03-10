@@ -76,15 +76,15 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 
 ### Shooting fix enemies
 
-|Picture        |Behaviour      |
-|:-------------:|:-------------:|
-|               |               |
-|               |               |
-|               |               |
-|               |               |
-|               |               |
-|               |               |
-|               |               |
+|Picture        |Behaviour      |Stages at which it appears|
+|:-------------:|:------------- |:------------------------:|
+|![TurretLVL2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/turretLVL2.png?raw=true)|               |2                          |
+|![TurrLVL3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/ShipTurretLVL3.png?raw=true)               |               |3                          |
+|               |               |                          |
+|               |               |                          |
+|               |               |                          |
+|               |               |                          |
+|               |               |                          |
 
 
 
