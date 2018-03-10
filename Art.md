@@ -32,7 +32,7 @@ A "cameo"
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
 
-![Akira](https://hg101.kontek.net/lastresort/comp1.png)
+![Akira](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/68747470733a2f2f68673130312e6b6f6e74656b2e6e65742f6c6173747265736f72742f636f6d70312e706e67.png)
 
 _Screenshot of the film: Akira_
 
