@@ -37,7 +37,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![P2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Main%20characters/Player2.png?raw=true)               | YS-024        |
 
 
-### Enemies and Bosses
+### Enemies 
 
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
@@ -65,6 +65,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![Armored Exoskeleton](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/armored_exoskeleton.png)|**Armored Exoskeleton**|This enemy also spawns from a hangar. It chases the player around, while shooting a fireball at his direction. It can be a really annoying enemy, and if this wasn't enough, it spawns at a high rate. |Stage 5|1|300|
 |![Space Eye](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/space_eye.png)|**Space Eye**|It moves up and down at a constant speed.  Periodically, as it opens its "eye", it shoots three big fireballs to the left, in a straight horizontal line. It fills the whole tunnel, so the player has to kill it must be killed if the player wants to progress. There are a great quantity of these enemies in the tunnel, which makes it a really difficult part. It can only be damaged shooting at the opened eye. The player can pass between the fireballs, but must be really precise.|Stage 5|10|300|
 
+### Bosses
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
 |![Brucken](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Boss%20Lvl%201.png?raw=true)|**Brucken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth. Its weak point is in the mentioned core. |Stage 1|?|5000|
