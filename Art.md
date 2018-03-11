@@ -1,8 +1,8 @@
 # Page Content
-1. [Mood Analisis](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#mood-analisis)
-2. [Concept Art](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#concept-art)
-3. [Art References](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#art-references)
-4. [Level Art](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-art)
+1. [**Mood Analisis**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#mood-analisis)
+2. [**Concept Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#concept-art)
+3. [**Art References**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#art-references)
+4. [**Level Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-art)
     * [Level 1 - City Wasteland](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-1-city-wasteland)
     * [Level 2 - Flooded Wasteland](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-2-flooded-wasteland)
     * [Level 3 - Cave Lair](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-3-cave-lair)
