@@ -56,5 +56,3 @@ http://www.ign.com/faqs/2005/last-resort-walkthrough-650034
 http://snk.wikia.com/wiki/Fatal_Fury:_King_of_Fighters/Last_Resort_Soundtrack
 
 http://snk.wikia.com/wiki/Last_Resort
-
-http://www.culturaneogeo.com/reviews/lastresortrev.htm
