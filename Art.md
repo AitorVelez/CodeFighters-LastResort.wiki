@@ -1,4 +1,4 @@
-**(Editing)**
+You can find all the sprites [here](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sprites).
 
 # Mood Analisis  
 The plot is set in a future time where humans have to battle against machinery. Last Resort's art is presented as quite realistic and complex based on its era standards (see R-Type), given the fact that it is pixel art. Moreover, it contributes to generate the atmosphere in which the gameplay will be displayed. That is to say, the game has got many resources to evoke a wide variety of machines and other engineering apparatuses, that are used as the background for certain levels.  
@@ -56,7 +56,7 @@ _Left side: Akira ; right side: Last Resort_
 
 ## Level Art
 
-## Level 1
+## Level 1: City Wasteland
 
 ##### CITY
 
@@ -73,7 +73,7 @@ Finally, we come up against a massive crater, the scenario for the boss battle.
 [Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/backgroundlvl1.png)
 
 
-## Level 2
+## Level 2: Flooded Wasteland
 
 ##### DESTROYED CITY
 
@@ -82,7 +82,7 @@ The snake-type enemy which appears at the start of this level is artistically wo
 
 [Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_2.png)
 
-## Level 3
+## Level 3: Cave Lair
 
 ##### SEA & MACHINERY
 
@@ -97,7 +97,7 @@ Having briefly gone through space, the boss fight occurs in front of a city land
 tileset: 
 
 
-## Level 4
+## Level 4: Volcano Lair
 
 ##### MACHINERY
 
@@ -107,7 +107,7 @@ The level focuses on showing massive amounts of cables, connections and devices,
 tileset: 
 
 
-## Level 5
+## Level 5: Outer Space
 
 ##### SPACE
 At the final stage, our spaceship makes its way through the outer space at vertiginous speed. A giant enemy, call it a spaceship, emerges and we must destroy part of it with the purpouse of entering. Consequently, the interior is shown as we proceed to fight against the final boss: sort of a robotic alien creature with the mouth wide open.  
@@ -128,8 +128,6 @@ RedPill: [https://github.com/RedPillStudios/Last-Resort-Project](https://github.
 
 Syncore: [https://github.com/SyncoreLastResort/Last_Resort_Syncore](https://github.com/SyncoreLastResort/Last_Resort_Syncore)
 
-
-# Sprites? 
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki)       
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
