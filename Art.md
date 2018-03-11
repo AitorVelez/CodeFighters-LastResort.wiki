@@ -80,7 +80,7 @@ tileset:
 A City is now displayed completely flooded. We move along the ruins and come up against a partially destroyed brick wall.
 The snake-type enemy which appears at the start of this level is artistically worth mentioning and creative. 
 
-tileset: [Tileset](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Background/Background_2.png)
+[Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_2.png)
 
 
 ## Level 3
