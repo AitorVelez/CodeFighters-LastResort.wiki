@@ -2,13 +2,13 @@
 
 1. [**Introduction**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#introduction)
 2. [**Music**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#music)
-3. [**SFX**]()
-4. [**Levels**]() 
-    * [__]()
-    * [__]()
-    * [__]()
-    * [__]()
-    * [__Ñ]()
+3. [**Effects**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#effects)
+4. [**Levels**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#levels) 
+    * [_Level 1 - City Wasteland_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#level-1---city-wasteland)
+    * [_Level 2 - Flooded Wasteland_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#level-2---flooded-wasteland)
+    * [_Level 3 - Cave Lair_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#level-3---cave-lair)
+    * [_Lvl 4 - Volcano Lair_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#lvl-4---volcano-lair)
+    * [_Level 5 - Outer Space_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#level-5---outer-space)
 
 # Introduction
 All the sound effects and melodies in Last Resort were carefully produced in order to fit in this futuristic thecno-like thematic, and they fullfill the visual part of the game as well, giving it the realism that it needs.
