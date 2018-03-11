@@ -11,7 +11,7 @@
 
 
 nai
-     *nanai 
+      *nanai 
            *nanai
 ## Narrative Structure
 
