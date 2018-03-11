@@ -29,9 +29,11 @@ A "cameo" from SNK vs Capcom
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
 
+_Left side: Akira ; right side: Last Resort_
+
 ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCity.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortBuildings.png)
 
-_Left side: Akira ; right side: Last Resort_
+
 
 
 
@@ -39,7 +41,7 @@ _Left side: Akira ; right side: Last Resort_
 ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedAkiraCrater.png) ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedResortCrater.png)
 
 
-_Left side: Akira ; right side: Last Resort_
+
 
 
 
@@ -48,7 +50,7 @@ _Left side: Akira ; right side: Last Resort_
 
 
 
-_Left side: Akira ; right side: Last Resort_
+
 
 
 
