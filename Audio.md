@@ -2,6 +2,9 @@ All the sound effects and melodies in Last Resort were carefully produced in ord
 
 Also you can listen to all the songs in the game in the difficulty menu, at the start of the game. In this location we will feature the the game's soundtracks, and the sound effects as well.
 
+[Music folder](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/last%20resort%20wav%20music)
+[Sound effects folder](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sound%20effects/SFX)
+
 **Music:**
 1. [[Jack to the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/02%20-%20Jack%20to%20the%20Metro%20(Stage%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays at the start of stage 1)
 2. [[Vice](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/03%20-%20Vice%20(Boss%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav)] - (song that plays when entering the stage 1 bossfight)
