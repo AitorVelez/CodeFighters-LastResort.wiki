@@ -44,9 +44,9 @@ The following characteristics are about the Neo Geo System, the main console for
 
 ### Hardware:
 
-2 joystiks and four-button layout type like MVS cabinet. On the arcades machines you can save the game in a memory card, with this memory card you can continue the game in the SNK home console Neogeo.
+2 joysticks and four-button layout type like MVS cabinet. On the arcade machines you can save the game in a memory card, with this memory card you can continue the game in the SNK home console Neogeo.
 
-The arcade version of the videogame hardware is called Multi Video System (MVS), and it can have up to 6-slots differing in the amount of game cartridges loaded into the machine at the time. This system in the console versions is called Advanced Entertainment System (AES). Both systems can execute identical machine code, so the user can move EPROMs between both console.
+The arcade version of the videogame hardware is called Multi Video System (MVS), and it has up to 6-slots differing in the amount of game cartridges loaded into the machine at the time. This system in the console versions is called Advanced Entertainment System (AES). Both systems can execute identical machine code, so the user can move EPROMs between both console.
 
 The ROM size is up to 330 megabits, this original ROM size specification was later enhanced on cartridges with bank switching memory technology, increasing the maximum cartridge size to around 716 megabits.
 
@@ -65,7 +65,7 @@ Battery-backup: 64 KB
 
 **Video:**
 
-SNK system draw the sprites in vertical strips of 16 pixel wide, thw sprites can be up to 512 pixels tall, and can draw a total of 380 sprites on the screen at a time.
+SNK system draws the sprites in vertical strips of 16 pixel wide, the sprites can be up to 512 pixels tall, and can draw a total of 380 sprites on the screen at a time.
 
 The graphic data bus is 24-bit
 
