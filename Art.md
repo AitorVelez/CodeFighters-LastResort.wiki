@@ -70,7 +70,7 @@ Then, our spaceship goes through a tunnel. At this moment, the player is introdu
 
 Finally, we come up against a massive crater, the scenario for the boss battle. 
 
-![Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/bg%20lvl%201.png)
+[Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/backgroundlvl1.png)
 
 
 ## Level 2
