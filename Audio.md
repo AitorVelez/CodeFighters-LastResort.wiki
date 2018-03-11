@@ -130,13 +130,13 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 
 All this information  has been researched by all other groups. Their github link is down below.Check it out!
 
-[Circus Games](https://github.com/dusthandler/CITM_Proyecto_1)
+Circus games: [https://github.com/dusthandler/CITM_Proyecto_1](https://github.com/dusthandler/CITM_Proyecto_1)
 
-[JADY](https://github.com/Dasanch/Project_1_JADY_UPC)
+JADY: [https://github.com/Dasanch/Project_1_JADY_UPC](https://github.com/Dasanch/Project_1_JADY_UPC)
 
-[RedPill](https://github.com/RedPillStudios/Last-Resort-Project)
+RedPill: [https://github.com/RedPillStudios/Last-Resort-Project](https://github.com/RedPillStudios/Last-Resort-Project)
 
-[Syncore](https://github.com/SyncoreLastResort/Last_Resort_Syncore)
+Syncore: [https://github.com/SyncoreLastResort/Last_Resort_Syncore](https://github.com/SyncoreLastResort/Last_Resort_Syncore)
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
 [Next page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
