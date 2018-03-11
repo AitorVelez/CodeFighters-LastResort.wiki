@@ -6,7 +6,7 @@ When you start the game you see the logos of SNK and NeoGeo. Then an animation c
 
 ![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/initialVid.png?raw=true)
 
-After the starting screen shows up with the name of the game, and if you are playing on an arcade, the game will ask you to insert a coin, that will count as your number of lives. Then you will continue in the options menu.
+After the starting screen shows up with the name of the game, if you are playing on an arcade, the game will ask you to insert a coin, that will count as your number of lives. Then you will continue in the options menu.
 
 ![Options](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20Options/GameOptions.png?raw=true) ![tut](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Tutorial/lresort013.png?raw=true)
 
