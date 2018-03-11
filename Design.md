@@ -11,7 +11,7 @@
     * [Common enemies](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#enemies)
     * [Bosses](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#bosses)
     * [Shooting fix enemies](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#shooting-fix-enemies)
-5. [Items and Power-Ups](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#items-and-powerups)
+5. [**Items and Power-Ups**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#items-and-powerups)
 8. [**Gameplay**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#gameplay)
 9. [**Controls**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#controls)
 
