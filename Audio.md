@@ -128,7 +128,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 
 
 
-All this information  has been researched by all other groups. Their github link is down below.Check it out!
+All this information  has been researched with the help of other groups. Their github link is down below.Check it out!
 
 Circus games: [https://github.com/dusthandler/CITM_Proyecto_1](https://github.com/dusthandler/CITM_Proyecto_1)
 
