@@ -19,14 +19,14 @@ All battle-torn space veterans are defeated, and they turn out to be computer's 
 
 ## Analysis of each level
 
-### Level 1 - __City Wasteland__
+### Level 1 - _City Wasteland_
 
 The first level starts with a spawn of common flying enemies and proceeds to introduce "jumpers". When the player gets to the tunnel, the screen fills up with enemies; then, by leaving it behind, the final part of the level becomes less complicated. 
 
-### Level 2 - __Flooded Wasteland__
+### Level 2 - _Flooded Wasteland_
 As it begins, an elongated enemy shows up and follows the ship: having to confront it can be tedious. Moving on, a sequence of turrets awaits. It is indeed recommendable to use the full height of the screen. The boss' movement and attack is very limited in range. 
 
-### Level 3 -  __Cave Lair__
+### Level 3 -  _Cave Lair_
 
 A ship will appear multiple times and the user should be safe only if (s)he stays at the top. After destroying it, many enemies spawn and approach the spaceship in circles. Finally, the robot boss can be defeated by aiming to its red orb. 
 
