@@ -1,3 +1,5 @@
+# Page Content
+
 All the sound effects and melodies in Last Resort were carefully produced in order to fit in this futuristic thecno-like thematic, and they fullfill the visual part of the game as well, giving it the realism that it needs.
 
 Also you can listen to all the songs in the game in the difficulty menu, at the start of the game. In this location we will feature the the game's soundtracks, and the sound effects as well.
