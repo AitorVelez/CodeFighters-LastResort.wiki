@@ -1,4 +1,4 @@
-You can find all the sprites [here](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sprites).
+
 
 # Mood Analisis  
 The plot is set in a future time where humans have to battle against machinery. Last Resort's art is presented as quite realistic and complex based on its era standards (see R-Type), given the fact that it is pixel art. Moreover, it contributes to generate the atmosphere in which the gameplay will be displayed. That is to say, the game has got many resources to evoke a wide variety of machines and other engineering apparatuses, that are used as the background for certain levels.  
@@ -125,7 +125,9 @@ At the final stage, our spaceship makes its way through the outer space at verti
  
 [Part 2](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Backgroundlvl5-1.png)
 
+SPRITES
 
+You can find all the sprites [here](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sprites).
 
 **WE DO NOT OWN ANY OF THIS INFORMATION**
 
