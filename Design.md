@@ -34,7 +34,7 @@ A ship will appear multiple times and the user should be safe only if (s)he stay
 
 This level does not follow the general pattern. Instead, it focuses on making the user struggle with the screen size and movements. Therefore, it requires a refined technique. 
 
-### LEVEL 5 - _Outer Space_
+### Level 5 - _Outer Space_
 
 The player must make his way into the ship, where (s)he is quickly bombarded. Right after, it is posible to place yourself in a spot where you can avoid the ship's missiles and simultaneously eliminiate enemies. At the end, having gone through an asteroid field, the final boss (alien) shows up.  
 
