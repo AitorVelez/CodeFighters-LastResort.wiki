@@ -64,7 +64,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 
 2. Lvl 2
 
-[Spawn kamikaze sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
+* [Spawn kamikaze sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
 * [Kamikaze combustion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)
 * [Ship immersion](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/203.%20Ship%20immersion.wav)
 * [Ship emerging from water](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/204.%20Ship%20getting%20out%20of%20the%20water.wav)
