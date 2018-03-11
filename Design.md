@@ -11,8 +11,8 @@
 
 
 nai
-    * nanai 
-          * nanai
+     *nanai 
+           *nanai
 ## Narrative Structure
 
 The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution, humans had turned the land into a vast desert, and they have started the space emigration.
