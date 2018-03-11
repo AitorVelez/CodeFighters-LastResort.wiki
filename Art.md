@@ -24,7 +24,7 @@ Original cover
 
 ![](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Wiki/Design/ResizedCameo.png)
 
-A "cameo"
+A "cameo" from SNK vs Capcom
 
 # Art References
 Apparently, some of the backgrounds are an obvious reference to the anime "Akira" (1998). We will now proceed to show the similarities: 
