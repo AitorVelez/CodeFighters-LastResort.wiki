@@ -113,7 +113,7 @@ tileset:
 At the final stage, our spaceship makes its way through the outer space at vertiginous speed. A giant enemy, call it a spaceship, emerges and we must destroy part of it with the purpouse of entering. Consequently, the interior is shown as we proceed to fight against the final boss: sort of a robotic alien creature with the mouth wide open.  
 
 
-![Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/backgroundlvl5tileset.png)
+[Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/backgroundlvl5tileset.png)
  
 
 
