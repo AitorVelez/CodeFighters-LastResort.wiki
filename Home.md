@@ -30,7 +30,7 @@ Department | Member
 
 ![Team photo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Team%20Photo/CodeFighters.jpeg?raw=true)
 
-## Links:
+## Pages:
 
 [Art](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)
 
@@ -43,3 +43,16 @@ Department | Member
 [General Analysis](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
  
 
+## References
+
+https://hg101.kontek.net/lastresort/lastresort.htm
+
+http://www.shmups.com/reviews/lastresort/index.html
+
+https://gamefaqs.gamespot.com/neo/582041-last-resort/faqs/38168
+
+http://www.ign.com/faqs/2005/last-resort-walkthrough-650034
+
+http://snk.wikia.com/wiki/Fatal_Fury:_King_of_Fighters/Last_Resort_Soundtrack
+
+http://snk.wikia.com/wiki/Last_Resort
