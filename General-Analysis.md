@@ -42,7 +42,7 @@ Last resort is a videogame developed and released by SNK, a Japanese video game 
 
 The following characteristics are about the Neo Geo System, the main console for which the game was made.
 
-## Hardware:
+**Hardware:** 
 
 2 joysticks and four-button layout type like MVS cabinet. On the arcade machines you can save the game in a memory card, with this memory card you can continue the game in the SNK home console Neogeo.
 
