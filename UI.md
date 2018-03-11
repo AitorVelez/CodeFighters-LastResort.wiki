@@ -1,3 +1,9 @@
+# Page Content
+1. [**Game Start and Tutorial**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI#game-start-and-tutorial)
+2. [**In Game**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI#in-game)
+3. [**Finishing Game**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI#finishing-game)
+
+___
 You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Wiki/UI) in our repository.
 
 # Game Start and tutorial
