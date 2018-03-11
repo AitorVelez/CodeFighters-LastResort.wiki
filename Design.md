@@ -79,8 +79,8 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![BlueH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/BlueH.png?raw=true) ![RedH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/RedH.png?raw=true)               |**H power**        |The H pick-up gives you cluster missiles.                    |               
 |![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/BlueL.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/RedL.png?raw=true)               |**L power**        |The L pick-up gives you lasers.                              | 
 |![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/BlueG.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/RedG.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
-|![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20S.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
-|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
+|![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/SBox.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
+|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/ZBox.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
 
 #### NOTE: Blue vs. Red power
 ***
