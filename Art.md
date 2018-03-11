@@ -66,7 +66,7 @@ _Left side: Akira ; right side: Last Resort_
 
 
 
-## Level Art
+# Level Art
 
 ## Level 1: City Wasteland
 
