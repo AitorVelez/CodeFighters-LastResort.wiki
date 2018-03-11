@@ -58,7 +58,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ### Common Enemies
 
 | Character| Name| Behaviour|Stages|Hits|Points|
-|:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
+|:-------------:|:-------------:|:-------------|:-------------:|:----:|:------:|
 |![Bumblebee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Bumble bee**|They move in a straight horizontal line from right to left.|1, 2|1| 100  |
 |![Blue Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/blue_car_01.png)![Brown car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/brown_car_01.png)![Red Car](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/red_car_01.png)|**Cars**|They are not exactly "enemies" as they do not represent any danger to the player. These cars are located in the bottom and move to the right of the screen, at different speeds. They can be killed to gain extra score points.|1|1|100|
 |![Iron Craw](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/iron_craw.png)|**Iron claw**|It spawns little drones that follow the Space Ship for a period of time. Ends up going out of screen through the left if not killed.|1|30|1000| 
@@ -97,7 +97,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 
 ### Shooting fix enemies
 
-|Picture        |Behaviour      |Stages at which it appears|
+|Picture        |Behaviour      |Stages|
 |:-------------:|:------------- |:------------------------:|
 |![TurretLVL2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/turretLVL2.png?raw=true)|The way becomes narrow and we find that the top and the bottom of the screen is full of these turrets, they shot small fireballs towards you. The speed of the shoot is not very fast, but the big quantity of turrets put you in a dangerous situation.|2                          |
 |![TurrLVL3](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/ShipTurretLVL3.png?raw=true)|These turrets behave in a similar way as the previous one does. They shot fireballs, but in this level the speed of the bullets has been increased.These turrets are situated at the top of the ship.|3                          |
