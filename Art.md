@@ -1,5 +1,5 @@
 # Page Content
-1. [**Mood Analisis**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#mood-analisis)
+1. [**Mood Analysis**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#mood-analisis)
 2. [**Concept Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#concept-art)
 3. [**Art References**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#art-references)
 4. [**Level Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-art)
@@ -10,7 +10,7 @@
     * [_Level 5: Outer Space_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-5-outer-space)
 
 
-# Mood Analisis  
+# Mood Analysis  
 The plot is set in a future time where humans have to battle against machinery. Last Resort's art is presented as quite realistic and complex based on its era standards (see R-Type), given the fact that it is pixel art. Moreover, it contributes to generate the atmosphere in which the gameplay will be displayed. That is to say, the game has got many resources to evoke a wide variety of machines and other engineering apparatuses, that are used as the background for certain levels.  
 
 # Concept Art 
