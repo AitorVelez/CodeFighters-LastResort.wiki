@@ -1,6 +1,6 @@
-Welcome to the CodeFighters - LastResort wiki!
-
 # LAST RESORT - Code Fighters
+
+Welcome to the CodeFighters - LastResort wiki!
 
 ![Logo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Team%20logo/codefighters.png)
 
