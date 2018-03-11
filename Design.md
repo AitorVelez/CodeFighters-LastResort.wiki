@@ -5,14 +5,10 @@
 4. [**Enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#enemies)
 5. [**Bosses**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#bosses)
 6. [**Items and Power-Ups**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#items-and-powerups)
-7. [**Shooting fix enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#shooting-fix-enemies)
+    7. [**Shooting fix enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#shooting-fix-enemies)
 8. [**Gameplay**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#gameplay)
-9. [**Controls**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#controls)
+    9. [**Controls**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#controls)
 
-
-nai
-      *nanai 
-           *nanai
 ## Narrative Structure
 
 The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution, humans had turned the land into a vast desert, and they have started the space emigration.
