@@ -36,11 +36,11 @@ Department | Member
 
 * [**_Audio_**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
 
-* [**UI**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
+* [**_UI_**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
 
-* [**Design**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
+* [**_Design_**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design)
 
-* [**General Analysis**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
+* [**_General Analysis_**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis)
  
 
 ## References
