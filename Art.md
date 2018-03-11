@@ -114,6 +114,21 @@ At the final stage, our spaceship makes its way through the outer space at verti
 tileset: 
  
 
+**WE DO NOT OWN ANY OF THIS INFORMATION**
+
+
+
+All this information  has been researched with the help of other groups. Their github link is down below.Check it out!
+
+Circus games: [https://github.com/dusthandler/CITM_Proyecto_1](https://github.com/dusthandler/CITM_Proyecto_1)
+
+JADY: [https://github.com/Dasanch/Project_1_JADY_UPC](https://github.com/Dasanch/Project_1_JADY_UPC)
+
+RedPill: [https://github.com/RedPillStudios/Last-Resort-Project](https://github.com/RedPillStudios/Last-Resort-Project)
+
+Syncore: [https://github.com/SyncoreLastResort/Last_Resort_Syncore](https://github.com/SyncoreLastResort/Last_Resort_Syncore)
+
+
 # Sprites? 
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki)       
