@@ -93,22 +93,6 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![King](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/KING.png)|**THE KING**|The king is the alien that infected the main computer, corrupting everything. There are plenty of turrets protecting this boss, this ones respawn after a short period of time after being killed. At first it has a protective shell that can be easily destroyed, then the king can start shooting a laser that expands in 8 different axis after reaching a range. His little mouth is his weak point   |Stage 5|?|5000|
 
 
-
-### Items and powerups
-
-| Pow(picture)  | Name          |Description                                                  |
-|:-------------:|:-------------:|:----------------------------------------------------------- |
-|![BlueH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/BlueH.png?raw=true) ![RedH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/RedH.png?raw=true)               |**H power**        |The H pick-up gives you cluster missiles.                    |               
-|![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/BlueL.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/RedL.png?raw=true)               |**L power**        |The L pick-up gives you lasers.                              | 
-|![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/BlueG.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/RedG.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
-|![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/SBox.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
-|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/ZBox.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
-
-#### NOTE: Blue vs. Red power
-***
-H, L and G power can be red or blue. The blue orb rebounds off walls, while the red orb rolls along walls and hit
-anything in the way.
-
 ### Shooting fix enemies
 
 |Picture        |Behaviour      |Stages at which it appears|
@@ -125,6 +109,22 @@ anything in the way.
 |![Turret 5.5](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret5LVL5.png?raw=true)|This turret shots 5 fireballs on every shot. It is situated at the final part of the spaceship.               |    5                      |
 
 
+
+
+### Items and powerups
+
+| Pow(picture)  | Name          |Description                                                  |
+|:-------------:|:-------------:|:----------------------------------------------------------- |
+|![BlueH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/BlueH.png?raw=true) ![RedH](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/HBox/RedH.png?raw=true)               |**H power**        |The H pick-up gives you cluster missiles.                    |               
+|![BlueL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/BlueL.png?raw=true) ![RedL](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/LBox/RedL.png?raw=true)               |**L power**        |The L pick-up gives you lasers.                              | 
+|![Blue G](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/BlueG.png?raw=true) ![RedG](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/GBox/RedG.png?raw=true)              |**G power**       |The G power is two missiles that fly above and below you.    | 
+|![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/SBox.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
+|![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/ZBox.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
+
+#### NOTE: Blue vs. Red power
+***
+H, L and G power can be red or blue. The blue orb rebounds off walls, while the red orb rolls along walls and hit
+anything in the way.
 
 
 
