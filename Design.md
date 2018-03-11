@@ -8,7 +8,7 @@
     * [_Level 5 - Outer Space_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-5-outer-space)
 3. [**Main Characters**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#main-characters)
 4. [**Enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#enemies)
-    * [_Common enemies_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#enemies)
+    * [_Common enemies_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#common-enemies)
     * [_Bosses_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#bosses)
     * [_Shooting fix enemies_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#shooting-fix-enemies)
 5. [**Items and Power-Ups**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#items-and-powerups)
