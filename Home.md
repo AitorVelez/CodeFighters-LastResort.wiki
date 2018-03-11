@@ -1,6 +1,6 @@
-Welcome to the CodeFighters-LastResort wiki!
+Welcome to the CodeFighters - LastResort wiki!
 
-# LAST RESORT:Code Fighters
+# LAST RESORT - Code Fighters
 
 ![Logo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Team%20logo/codefighters.png)
 
@@ -19,7 +19,7 @@ The player controls a cyber jet with which has to complete 5 levels destroying t
 
 ![](https://www.arcade-museum.com/images/118/1181242126124.png)
 
-# Responsibilities
+## Responsibilities
 Department | Member
 |:---:|:---|
 |**Management**|[*Aitor Velez*](https://github.com/AitorVelez)
@@ -30,11 +30,11 @@ Department | Member
 
 ![Team photo](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Team%20Photo/CodeFighters.jpeg?raw=true)
 
-# Index:
+## Index:
 
-* [**Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)
+* [_**Art**_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)
 
-* [**Audio**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
+* [**_Audio_**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio)
 
 * [**UI**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/UI)
 
