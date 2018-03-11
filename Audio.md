@@ -1,6 +1,6 @@
-All the sound effects and melodies in the game were carefully produced in order to fit in this futuristic thecno-like thematic, they fullfill the visual part of the game as well, giving it the realism thet they need.
+All the sound effects and melodies in Last Resort were carefully produced in order to fit in this futuristic thecno-like thematic, and they fullfill the visual part of the game as well, giving it the realism that it needs.
 
-Also you can listen to all the songs in the game in the difficulty menu, at the start of the game. In this location we will feature the the game's soundtracks.
+Also you can listen to all the songs in the game in the difficulty menu, at the start of the game. In this location we will feature the the game's soundtracks, and the sound effects as well.
 
 **Music:**
 1. [[Jack to the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/02%20-%20Jack%20to%20the%20Metro%20(Stage%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays at the start of stage 1)
