@@ -124,13 +124,18 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Glass fireball sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/fireball%20glass/fireball.wav)
 * [Structure falling sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/structure/structure%20falling.wav)
 
-**WE DO NOT OWN ANY OF THIS SOUNDTRACKS AND SOUND EFFECTS**
+**WE DO NOT OWN ANY OF THIS INFORMATION**
 
-We want to thank all the groups that worked on the Last Resort project, they helped a lot when it comes to obtaining SFX sounds and sprites.
+
+
+All this information  has been researched by all other groups. Their github link is down below.Check it out!
 
 [Circus Games](https://github.com/dusthandler/CITM_Proyecto_1)
+
 [JADY](https://github.com/Dasanch/Project_1_JADY_UPC)
+
 [RedPill](https://github.com/RedPillStudios/Last-Resort-Project)
+
 [Syncore](https://github.com/SyncoreLastResort/Last_Resort_Syncore)
 
 [Previous page](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art)        
