@@ -1,13 +1,12 @@
 1. [**Narrative Structure**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#narrative-structure)
 2. [**Analysis of each level**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#analysis-of-each-level)
-3. [**Main Characters**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#main-characters)
+    3. [**Main Characters**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#main-characters)
 4. [**Enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#enemies)
 5. [**Bosses**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#bosses)
 6. [**Items and Power-Ups**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#items-and-powerups)
 7. [**Shooting fix enemies**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#shooting-fix-enemies)
 8. [**Gameplay**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#gameplay)
 9. [**Controls**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#controls)
-
 
 ## Narrative Structure
 
