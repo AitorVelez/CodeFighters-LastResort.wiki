@@ -141,6 +141,9 @@ SPRITES
 
 You can find all the sprites [here](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sprites).
 
+
+
+---
 **WE DO NOT OWN ANY OF THIS INFORMATION**
 
 
