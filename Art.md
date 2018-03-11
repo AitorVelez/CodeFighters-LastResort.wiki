@@ -88,7 +88,7 @@ The snake-type enemy which appears at the start of this level is artistically wo
 
 After defeating the previous level's boss, the player now enters a sea stage in where confronts a battleship. From the artistic point of view, it is indeed remarkable. 
 
-[Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_3.png)
+![Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_3.png)
 
 ##### CITY OVERVIEW 
 
