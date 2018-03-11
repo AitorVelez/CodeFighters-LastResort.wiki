@@ -5,9 +5,9 @@
 4. [**Level Art**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-art)
     * [_Level 1 - City Wasteland_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-1-city-wasteland)
     * [_Level 2 - Flooded Wasteland_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-2-flooded-wasteland)
-    * [Level 3 - Cave Lair](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-3-cave-lair)
-    * [Level 4: Volcano Lair](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-4-volcano-lair)
-    * [Level 5: Outer Space](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-5-outer-space)
+    * [_Level 3 - Cave Lair_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-3-cave-lair)
+    * [_Level 4: Volcano Lair_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-4-volcano-lair)
+    * [_Level 5: Outer Space_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-5-outer-space)
 
 
 # Mood Analisis  
