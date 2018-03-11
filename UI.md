@@ -2,11 +2,11 @@ You can find the UI [sprites](https://github.com/AitorVelez/CodeFighters-LastRes
 
 # Game Start and tutorial
 
-When you enter the game you see the logos of SNK and NeoGeo. Then an animation comes up and shows the name of Last Resort.
+When you start the game you see the logos of SNK and NeoGeo. Then an animation comes up and shows the name of Last Resort.
 
 ![StartLR](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/LastResort.png?raw=true) ![AnimationStart](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Starting%20titles/initialVid.png?raw=true)
 
-After this the starting screen shows up with the name of the game and a message that says "insert a coin" if you are playing on arcade and "push start button" if you are playing in a console. When we press the start button the option screen shows up. 
+After the starting screen shows up with the name of the game, we'll see a message that says "insert coin", . When we press the start button the options screen will appear. 
 
 ![Options](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Game%20Options/GameOptions.png?raw=true) ![tut](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/UI/Tutorial/lresort013.png?raw=true)
 
