@@ -1,8 +1,10 @@
 # Page Content
-1. [****]()
-2. [****]()
-3. [****]()
-4. [****]()
+1. [**Genre**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis#genre)
+2. [**Market Positioning**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis#market-positioning)
+3. [**History**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis#history)
+4. [**Technical Profile**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis#technical-profile)
+    * [_Last Resort Insights_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/General-Analysis#last-resort-insights)
+
 # Genre
 
 
