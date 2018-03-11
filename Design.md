@@ -1,4 +1,4 @@
-## Page Content
+# Page Content
 1. [**Narrative Structure**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#narrative-structure)
 2. [**Analysis of each level**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#analysis-of-each-level)
     * [_Level 1 - City Wasteland_](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Art#level-1-city-wasteland)
@@ -15,7 +15,7 @@
 8. [**Gameplay**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#gameplay)
 9. [**Controls**](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Design#controls)
 
-## Narrative Structure
+# Narrative Structure
 
 The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution, humans had turned the land into a vast desert, and they have started the space emigration.
 
@@ -23,7 +23,7 @@ Humans have started building cities in the space, but then a dangerous signal is
 
 All battle-torn space veterans are defeated, and they turn out to be computer's soldiers. There's a last operation to be done: LAST RESORT.
 
-## Analysis of each level
+# Analysis of each level
 
 ### Level 1 - _City Wasteland_
 
@@ -45,7 +45,7 @@ This level does not follow the general pattern. Instead, it focuses on making th
 The player must make his way into the ship, where (s)he is quickly bombarded. Right after, it is posible to place yourself in a spot where you can avoid the ship's missiles and simultaneously eliminiate enemies. At the end, having gone through an asteroid field, the final boss (alien) shows up.  
 
 
-### Main Characters
+## Main Characters
 
 | Character     | Name          |
 |:-------------:|:-------------:|
@@ -53,7 +53,9 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![P2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Main%20characters/Player2.png?raw=true)               | YS-024        |
 
 
-### Enemies 
+## Enemies 
+
+### Common Enemies
 
 | Character| Name| Behaviour|Stages at which it appears|Hits|Points|
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
