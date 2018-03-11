@@ -1,6 +1,14 @@
 # Page Content
 
-1. [
+1. [Introduction](https://github.com/AitorVelez/CodeFighters-LastResort/wiki/Audio#introduction)
+2. [Music]()
+3. [SFX]()
+4. [Levels]() 
+    * []()
+    * []()
+    * []()
+    * []()
+    * []()
 
 # Introduction
 All the sound effects and melodies in Last Resort were carefully produced in order to fit in this futuristic thecno-like thematic, and they fullfill the visual part of the game as well, giving it the realism that it needs.
