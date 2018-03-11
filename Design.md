@@ -82,6 +82,11 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![Spow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20S.png?raw=true)               |**S power**        |This will boost your speed and maneuverability.              | 
 |![Zpow](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sprites/Powerups/Caja%20Z.png?raw=true)                    |**Zpower**        |This will slow you down, so avoid it.                        |        
 
+#### NOTE: Blue vs. Red power
+***
+H, L and G power can be red or blue. The blue orb rebounds off walls, while the red orb rolls along walls and hit
+anything in the way.
+
 ### Shooting fix enemies
 
 |Picture        |Behaviour      |Stages at which it appears|
@@ -98,12 +103,6 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![Turret 5.5](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/Turret5LVL5.png?raw=true)|This turret shots 5 fireballs on every shot. It is situated at the final part of the spaceship.               |    5                      |
 
 
-
-
-#### NOTE: Blue vs. Red power
-***
-H, L and G power can be red or blue. The blue orb rebounds off walls, while the red orb rolls along walls and hit
-anything in the way.
 
 
 
