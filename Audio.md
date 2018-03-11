@@ -49,7 +49,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Damage upgrade](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/018.%20Damage%20upgrade.wav)
 * [Movement speed upgrade](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/019.%20Move%20speed%20upgrade.wav)
 
-### 1. Lvl 1
+### Level 1 - City Wasteland
 
 * [Boss explosion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/020.%20Boss%20explosion%20-%20center.WAV)
 * [Boss turn around](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)
@@ -68,7 +68,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Boss fall attck sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_1/110.%20Boss%201%20-%20Attack%203%20(fall).wav)
 * [Boss attack 3 explosion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav)
 
-### 2. Lvl 2
+### Level 2 - Flooded Wasteland
 
 * [Spawn kamikaze sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
 * [Kamikaze combustion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)
@@ -82,7 +82,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Boss attack 1 sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
 * [Boss attack 2 sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
 
-### 3. Lvl 3
+### Level 3 - Cave Lair
 
 * [Boss falling on the ground sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)
 * [Boss flying attack sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)
@@ -101,7 +101,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Darck rocket launch sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/DARK%20GREY%20ROCKET%20LAUNCH.wav)
 * [Dark rockets explosion sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/EXPLOSION%20OF%20THE%20GREY%20ROCKETS.wav)
 
-### 4. Lvl 4
+### Lvl 4 - Volcano Lair
 
 * [Ball with turrets laser sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
 * [Turret levitation sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/ruido_Fondo_Levitacion.wav)
@@ -116,7 +116,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Sphere turret shooting sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal%20central.wav)
 * [Sphere turret shooting sound 2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal.wav)
 
-### 5. Lvl 5
+### Level 5 - Outer Space
 
 * [Shooting laser from ground](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/Laser%20en%20pared/shooting%20laser.wav)
 * [Laser spawning sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/Lasers/lasers%20spawning.wav)
