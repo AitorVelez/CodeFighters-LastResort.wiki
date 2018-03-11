@@ -49,7 +49,6 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |![Tank](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/tank.png)|**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 |![Metal bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/bee.png)|**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
 |![Red Lamella img](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Minion.png?raw=true)|**Red Lamella**|It's the same as Lamella, but way harder to kill and most importantly it does not disappear. It keeps chasing the player untill its killed. It spawns with the final bosses of each stage.|Stages 1, 2, 3, 4, 5|?|300|
-|![RB](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/RedBugLVL4.png?raw=true)|**Red Bug**|   |   |   |
 |![Bounty Hunter](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/enemy01_lvl2.png)|**Bounty Hunter**|In first place they play through the "background" to "approach" the space ship, showing their height on the screen. When they are near (same distance as the spaceship) then they propulse themselves to the left of the screen in a straight line.|Stage 2|1|100|
 |![Enemy 02](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/enemy_02.png)|**Enemy 02**|They spawn from a hangar. They ascend or descend (as they appear both on the top or the bottom of the screen) to the height of the player and then they fastly fly forward(left of the screen). In their ascension/descension, they don't reach the other edge of the screen so there is a "free" spot for the player there.|Stage 2|1|200|
 |![Gustav](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/gustav.png)|**Gustav**|This enemy with worm-like appearence, emerges from the sea. It follows the player throught the screen. He can rest the chase for a moments by diving in the water for trying it again in a moment. Its weak point is in the head.  |Stage 2|?|1000|
@@ -59,7 +58,7 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**Jumpers**|It appears jumping from the sea or spawned by the submarine. It shoots a laser in a horizontal straight line, while moving slowly towards the player's spaceship.|Stage 3, 4?|1|300| 
 ||**(That pokemon) Frog**|It spawns in the ground and it propulses itself towards the spaceship. It doesn't have any kind of weapon, just tries to collide with the player. If it doesn't succeed, it will try again until its killed.|Stage 3|2|200|
 ||**The Eye**|||||
-||**Red bug**|||||
+|![RB](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/OtherShootingElements/RedBugLVL4.png?raw=true)|**Red Bug**|   |   |   |
 ||**Sandwich**|||||
 ||**Shooting Capsule**|||||
 ||**Ground Armor*|||||
