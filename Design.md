@@ -62,6 +62,10 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 ||**Red bug**|||||
 ||**Sandwich**|||||
 ||**Shooting Capsule**|||||
+||**Ground Armor*|||||
+||**Space Armor**|||||
+||**Thing Space**|||||
+
 |![Bruken](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/Boss%20Lvl%201.png?raw=true)|**Bruken**|Its the final boss of the first stage. It has 3 sets of movements: First it shots a fireball in a straight line from his core, at the bottom of its boddy. Secondly, it charges fastly towards the spaceship. And the last one consists in spitting dangerous acid from his mouth. Its weak point is in the mentioned core. |Stage 1|?|5000|
 |![Mechanical Crabb](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/mechanical_crabb.png)|**Mechanical Crab (Boss 2)**|This boss has 3 parts. One central part, where the flamethrower and the two weapons are located, and two extensions that are in contact with the top and the bottom of the tunnel. It has 3 sets of attack. The flamethrower, throws flames with high range and width. The two weapons shot toxic rays in straight line and high rate. And finally the two extensions throw guided drones that follow the player. Its weak point is located in the flamethrower.|Stage 2|?|5000| 
 ||**Golden Robot Boss 3**|   |3|   |
