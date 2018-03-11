@@ -1,8 +1,8 @@
 ## Narrative Structure
 
-The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution humans had turned the land into a vast desert. Humans have started the space emigration.
+The game is set in the year 2990 AD. World's population has risen until 90 billon inhabitants. Due to the exessive use of petrollium and its destructive air pollution, humans had turned the land into a vast desert, and they have started the space emigration.
 
-Humans have started building cities in the space, but then a dangerous signal is traced. There's a computer virus in the main computer of the third colony. With an alien advanced science,the computer has taken over and it is killing people. Coloniies and cities have been invaded by mobile machines, which are programmed to terminate human liveform. 
+Humans have started building cities in the space, but then a dangerous signal is traced. There's a computer virus in the main computer of the third colony. With an alien advanced science,the computer has taken over and it is killing people. Colonies and cities have been invaded by mobile machines, which are programmed to terminate human lifeform. 
 
 All battle-torn space veterans are defeated, and they turn out to be computer's soldiers. There's a last operation to be done: LAST RESORT.
 
@@ -43,8 +43,8 @@ The player must make his way into the ship, where (s)he is quickly bombarded. Ri
 |:-------------:|:-------------:|:-------------|:------------- |:----:|:------:|
 |![Bumblebee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/common_bee.png)|**Bumble bee**|They move in a straight horizontal line from right to left.|Stage 1, 2, 3, 4, 5|1| 100  |
 |![Iron Craw](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/iron_craw.png)|**Iron claw**|It spawns little drones that follow the Space Ship for a period of time. Ends up going out of screen through the left if not killed.|Stage 1 ..?|35(?)|1000| 
-|![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Dancers(?)**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
-|![Helper](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/power_up_dropper.png)|**Helper ??**|It goes up and down, while crossing the screen from right to left. It drops a power up when killed.|1|100|
+|![Dancer](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/dancer.png)|**Rinhos**|They go up and down through the screen while moving to the left.|Stages 1, 2, 3, 4, 5|5|300|
+|![Helper](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/power_up_dropper.png)|**Helper**|It goes up and down, while crossing the screen from right to left. It drops a power up when killed.|1|100|
 |![Lamella](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/lamella.png)|**Lamella**| They spawn and, after a brief delay, they fly to the last position of the space ship. If they don't hit the spaceship they disappear.|Stages 1, 2, 3, 4, 5(?)|1|100|
 |![Tank](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/tank.png)|**Tank**|Shots two turrets to the spaceship if the spaceship is above it. The turrets will not reach the player if it is on the bottom side of the screen.|Stage 1 |60?|2000|
 |![Metal bee](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Wiki/Design/Enemies%20sprite%20for%20table/bee.png)|**Metal bee**|This enemy follows the spaceship for a period of time. After this period, it gives up and goes off the screen through the left.|Stages 1, 2, 3, 4, 5|6|300|
