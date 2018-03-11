@@ -90,7 +90,7 @@ Removable memory card: 2KB or 68-pin JEIDA ver. 3 spec
 
 ![Memory Card](https://www.picclickimg.com/d/l400/pict/311999193870_/SNK-Neo-Geo-AES-Memory-Card-Japan-c.jpg)
 
-### Last Resort:
+## Last Resort insights:
 
 The following characteristics are about Last Resort:
 
