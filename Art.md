@@ -80,7 +80,7 @@ Finally, we come up against a massive crater, the scenario for the boss battle.
 A City is now displayed completely flooded. We move along the ruins and come up against a partially destroyed brick wall.
 The snake-type enemy which appears at the start of this level is artistically worth mentioning and creative. 
 
-![Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_2.png)
+[Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_2.png)
 
 ## Level 3
 
@@ -88,7 +88,7 @@ The snake-type enemy which appears at the start of this level is artistically wo
 
 After defeating the previous level's boss, the player now enters a sea stage in where confronts a battleship. From the artistic point of view, it is indeed remarkable. 
 
-![Tileset](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_3.png)
+[Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Background_3.png)
 
 ##### CITY OVERVIEW 
 
