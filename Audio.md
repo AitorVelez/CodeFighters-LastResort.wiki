@@ -6,7 +6,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 
 [Sound effects folder](https://github.com/AitorVelez/CodeFighters-LastResort/tree/master/Sound%20effects/SFX)
 
-**Music:**
+## **Music:**
 1. [[Jack to the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/02%20-%20Jack%20to%20the%20Metro%20(Stage%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays at the start of stage 1)
 2. [[Vice](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/03%20-%20Vice%20(Boss%201)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav)] - (song that plays when entering the stage 1 bossfight)
 3. [[The ruins of the metro](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/05%20-%20The%20Ruins%20of%20Metro%20(Stage%202)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST%20-%20NeoGeo.ogg)] - (song that plays when entering stage 2)
@@ -25,7 +25,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 16. [Game over song](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/16%20-%20Game%20Over%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav) - (plays when you loose)
 17. [[Flower dancing](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/last%20resort%20wav%20music/17%20-%20Flower%20Dancing%20(Ranking)%20-%20Last%20Resort%20(SNK%20Neo%20Geo)%20-%20OST.wav)] - (plays when checking at the ranking scores)
 
-**Effects:**
+## **Effects:**
 
 * [Insert coin sound effect](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/001.%20Coin%20inserted.wav)
 * [Tutorial sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/002.%20Tutorial.wav)
@@ -47,7 +47,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Damage upgrade](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/018.%20Damage%20upgrade.wav)
 * [Movement speed upgrade](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/019.%20Move%20speed%20upgrade.wav)
 
-1. Lvl 1
+### 1. Lvl 1
 
 * [Boss explosion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/020.%20Boss%20explosion%20-%20center.WAV)
 * [Boss turn around](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/General/021.%20Boss%20%20turn%20on%20(Tank-Boss2).wav)
@@ -66,7 +66,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Boss fall attck sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_1/110.%20Boss%201%20-%20Attack%203%20(fall).wav)
 * [Boss attack 3 explosion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_1/111.%20Boss%201%20-%20Attack%203%20(explosion).wav)
 
-2. Lvl 2
+### 2. Lvl 2
 
 * [Spawn kamikaze sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/201.%20Kamikaze%20(spawn).wav)
 * [Kamikaze combustion sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/202.%20Kamikaze%20(combustion).wav)
@@ -80,7 +80,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Boss attack 1 sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/211.%20Boss%202%20-%20Attack%201.wav)
 * [Boss attack 2 sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_2/212.%20Boss%202%20-%20Attack%202.WAV)
 
-3. Lvl 3
+### 3. Lvl 3
 
 * [Boss falling on the ground sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/First%20phase/contact%20with%20the%20ground%20when%20he%20fall.wav)
 * [Boss flying attack sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/FINAL%20BOSS/Second%20phate/BLUE%20ATACK%20FLYING%20SOUND.wav)
@@ -99,7 +99,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Darck rocket launch sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/DARK%20GREY%20ROCKET%20LAUNCH.wav)
 * [Dark rockets explosion sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_3/3lvl/rocket%20launcher%20with%20a%20chimney/EXPLOSION%20OF%20THE%20GREY%20ROCKETS.wav)
 
-4. Lvl 4
+### 4. Lvl 4
 
 * [Ball with turrets laser sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/laser.wav)
 * [Turret levitation sounds](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/Bola%20con%20torretas%20laser/ruido_Fondo_Levitacion.wav)
@@ -114,7 +114,7 @@ Also you can listen to all the songs in the game in the difficulty menu, at the 
 * [Sphere turret shooting sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal%20central.wav)
 * [Sphere turret shooting sound 2](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_4/torreta%20esfera%20de%20cristal/disparo%20torreta%20esfera%20de%20cristal.wav)
 
-5. Lvl 5
+### 5. Lvl 5
 
 * [Shooting laser from ground](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/Laser%20en%20pared/shooting%20laser.wav)
 * [Laser spawning sound](https://github.com/AitorVelez/CodeFighters-LastResort/blob/master/Sound%20effects/SFX/LVL_5/Lasers/lasers%20spawning.wav)
