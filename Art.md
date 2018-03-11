@@ -106,7 +106,13 @@ Having briefly gone through space, the boss fight occurs in front of a city land
 The level focuses on showing massive amounts of cables, connections and devices, all merged in a background which gets more compound at the end of the stage. 
 
 
-tileset: 
+[Tileset part 1](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/bglevel4_2.png)
+
+[Part 2](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Bglevel4.png)
+
+[Extra _ Part 3](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/bglvl4_Tinyupdown.png)
+
+[Extra _ Part 4](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/bglevel4(updown).png)
 
 
 ## Level 5: Outer Space
@@ -115,8 +121,9 @@ tileset:
 At the final stage, our spaceship makes its way through the outer space at vertiginous speed. A giant enemy, call it a spaceship, emerges and we must destroy part of it with the purpouse of entering. Consequently, the interior is shown as we proceed to fight against the final boss: sort of a robotic alien creature with the mouth wide open.  
 
 
-[Tileset of the level](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/bglvl5all.png)
+[Tileset part 1](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/backgroundlvl5-2.png)
  
+[Part 2](https://raw.githubusercontent.com/AitorVelez/CodeFighters-LastResort/master/Sprites/Background/Backgroundlvl5-1.png)
 
 
 
